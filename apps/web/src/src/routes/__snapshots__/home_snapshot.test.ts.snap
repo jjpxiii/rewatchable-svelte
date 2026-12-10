@@ -138,20 +138,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/SF-TB-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 91 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	91 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 34 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	34 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 15 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	15 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 178
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	178 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
@@ -199,20 +471,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/LAC-LAR-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 92 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	92 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 28 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	28 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 11 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	11 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 171.5
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	171.5 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
@@ -260,20 +804,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/CAR-CHI-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 95 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	95 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 22 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	22 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 6 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	6 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 167.5
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	167.5 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
@@ -321,20 +1137,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/NYJ-PHI-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 83 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	83 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 32 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	32 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 13 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	13 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 163
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	163 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
@@ -382,20 +1470,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/MIN-NE-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 81 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	81 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 30 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	30 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 12 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	12 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 157.5
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	157.5 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
@@ -443,20 +1803,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/HOU-IND-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 85 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	85 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 26 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	26 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 5 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	5 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 156
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	156 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
@@ -504,20 +2136,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/ARI-ATL-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 88 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	88 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 20 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	20 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 4 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	4 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 154
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	154 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
@@ -565,20 +2469,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/DET-GB-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 90 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	90 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 14 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	14 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 8 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	8 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 153
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	153 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
@@ -626,20 +2802,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/NO-NYG-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 89 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	89 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 8 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	8 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 1 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	1 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 142
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	142 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
@@ -687,20 +3135,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/CIN-CLE-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 80 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	80 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 16 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	16 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 10 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	10 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 141
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	141 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
@@ -748,20 +3468,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/DAL-DEN-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 76 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	76 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 24 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	24 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 3 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	3 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 139.5
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	139.5 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
@@ -809,20 +3801,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/JAX-KC-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 78 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	78 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 12 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	12 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 7 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	7 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 132.5
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	132.5 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
@@ -870,20 +4134,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/BAL-BUF-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 72 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	72 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 18 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	18 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 9 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	9 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 130.5
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	130.5 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
@@ -931,20 +4467,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/TEN-WSH-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 79 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	79 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 4 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	4 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 16 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	16 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 130.5
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	130.5 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
@@ -992,20 +4800,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/PIT-SEA-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 77 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	77 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 6 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	6 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 14 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	14 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 128.5
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	128.5 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
@@ -1053,20 +5133,292 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
             href="/game/LV-MIA-2025-01"
           >
             <div
-              class="w-full bg-white rounded-xl overflow-hidden border-2 border-gray-200 transition-all duration-500 relative"
+              class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 74 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Offensive Rating 🎯
+	74 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Offensive Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Sum of threshold bonuses for explosive offense (max ~12):
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Explosive-play rate (40+ yd gains / plays) above 3%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Big-play rate (20+ yd gains / plays) above 10%: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total points: &gt; 50 +1, &gt; 60 +2, &gt; 75 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Total yards: &gt; 800 +1, &gt; 1000 +2
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Yards per play: ≥ 5 +1, ≥ 6 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Each QB passer rating: &gt; 100 +0.5, &gt; 120 +1 (max +2)
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Scenario Rating 🍿 10 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Scenario Rating 🍿
+	10 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Scenario Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      How dramatic the win-probability swings were:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Win-probability swing (max − min home WP): &gt; 0.70 +1, &gt; 0.90 +2, &gt; 0.95 +3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% of the game: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Home team ahead 40–60% in the final quarter: +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Close finish: margin ≤ 3 +2, ≤ 8 +1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • +1 per 4th-quarter lead change
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Defensive Big Plays 🚧 2 
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Defensive Big Plays 🚧
+	2 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Defensive Big Plays
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Weighted count of disruptive defensive plays:
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Defensive touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Special-teams touchdown: ×3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Interception: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Fumble recovery: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Blocked kick: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Safety: ×1
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Goal-line stand (4th down inside the 5, no score): ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
                 <br />
-                 Total Rating 🧮 122
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Total Rating 🧮
+	122 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Total Rating
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      Offensive Rating × 1.5 + Defensive Big Plays × 0.5 + Scenario Rating × 1
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense is weighted the most, defense half, scenario full
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v2 🏆
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v2 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      raw = Offense × 1.5 + Defense × 0.5 + Scenario, then normalized to 1–100 via 1 + 99 × (1 − e^(−raw / 8.7)), so typical totals land mid-scale and blowouts saturate near 100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Offense (max ~12) is weighted ×1.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Defense (unbounded) is weighted ×0.5
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Scenario (max 10) is weighted ×1
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
+                 
+                <br />
+                 
+                <span
+                  class="group/rating relative inline-block cursor-help border-b border-dotted border-gray-400"
+                >
+                  Rating v3 📊
+	— 
+                  <span
+                    class="pointer-events-none absolute left-0 top-full z-30 mt-1 hidden w-64 rounded-lg bg-gray-900 p-3 text-left text-xs font-normal leading-relaxed text-white shadow-xl group-hover/rating:block"
+                  >
+                    <span
+                      class="mb-1 block font-bold"
+                    >
+                      Rating v3 (1–100)
+                    </span>
+                     
+                    <span
+                      class="mb-1 block"
+                    >
+                      1 + Offense (max 35) + Defense (max 20) + Scenario (max 44), clamped to 1–100.
+                    </span>
+                     
+                    <span
+                      class="block"
+                    >
+                      • Scenario drama is the biggest driver in v3
+                    </span>
+                    <span
+                      class="block"
+                    >
+                      • Every component is linearly scaled between a floor and ceiling
+                    </span>
+                    <!---->
+                  </span>
+                </span>
+                <!---->
               </p>
                
               <div
-                class="w-full h-full flex items-center justify-center bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
+                class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
               >
                 Spoil me !
               </div>
