@@ -142,6 +142,67 @@
 		});
 		return res;
 	});
+
+	let teamSortKey = $state('totalMean');
+	let teamSortDir = $state<'asc' | 'desc'>('desc');
+
+	const toggleTeamSort = (key: string) => {
+		if (teamSortKey === key) {
+			teamSortDir = teamSortDir === 'asc' ? 'desc' : 'asc';
+		} else {
+			teamSortKey = key;
+			teamSortDir = key === 'team' ? 'asc' : 'desc';
+		}
+	};
+
+	const fmtStat = (value: number) => (Number.isFinite(value) ? value.toFixed(2) : '—');
+
+	const sortedTeamStats = $derived.by(() => {
+		const dir = teamSortDir === 'asc' ? 1 : -1;
+		const value = (stats: (typeof statisticsPerTeam)[number]): string | number => {
+			switch (teamSortKey) {
+				case 'team':
+					return stats.teamName;
+				case 'totalMin':
+					return stats.total.min;
+				case 'totalMax':
+					return stats.total.max;
+				case 'offensiveMin':
+					return stats.offensive.min;
+				case 'offensiveMax':
+					return stats.offensive.max;
+				case 'offensiveMean':
+					return stats.offensive.mean;
+				case 'defensiveMin':
+					return stats.defensive.min;
+				case 'defensiveMax':
+					return stats.defensive.max;
+				case 'defensiveMean':
+					return stats.defensive.mean;
+				case 'scenarioMin':
+					return stats.scenario.min;
+				case 'scenarioMax':
+					return stats.scenario.max;
+				case 'scenarioMean':
+					return stats.scenario.mean;
+				default:
+					return stats.total.mean;
+			}
+		};
+		return [...statisticsPerTeam].sort((a, b) => {
+			const va = value(a);
+			const vb = value(b);
+			if (typeof va === 'string' || typeof vb === 'string') {
+				return String(va).localeCompare(String(vb)) * dir;
+			}
+			const aBad = !Number.isFinite(va);
+			const bBad = !Number.isFinite(vb);
+			if (aBad && bBad) return 0;
+			if (aBad) return 1;
+			if (bBad) return -1;
+			return (va - vb) * dir;
+		});
+	});
 </script>
 
 <svelte:head>
@@ -289,30 +350,66 @@
 		</div>
 		<div>
 			<p class="grow font-bold text-xl">Statistics by team</p>
-			<p>Criteria : min / max / mean</p>
-			{#each statisticsPerTeam as stats}
-				<h3>{stats.teamName}</h3>
-				<p>
-					Total : {stats.total.min.toFixed(2)} / {stats.total.max.toFixed(2)} / {stats.total.mean.toFixed(
-						2
-					)}
-				</p>
-				<p>
-					Offense: {stats.offensive.min.toFixed(2)} / {stats.offensive.max.toFixed(2)}
-					/
-					{stats.offensive.mean.toFixed(2)}
-				</p>
-				<p>
-					Defense: {stats.defensive.min.toFixed(2)} / {stats.defensive.max.toFixed(2)}
-					/
-					{stats.defensive.mean.toFixed(2)}
-				</p>
-				<p>
-					Scenario: {stats.scenario.min.toFixed(2)} / {stats.scenario.max.toFixed(2)} /
-					{stats.scenario.mean.toFixed(2)}
-				</p>
-				<br />
-			{/each}
+			<p>Criteria : min / max / mean — click a column header to sort</p>
+	{#snippet sortHeader(label: string, sortKey: string, align: 'left' | 'center' = 'center')}
+				<th
+					scope="col"
+					aria-sort={teamSortKey === sortKey
+						? teamSortDir === 'asc'
+							? 'ascending'
+							: 'descending'
+						: 'none'}
+					class="px-2 py-1 {align === 'left' ? 'text-left' : 'text-center'}"
+				>
+					<button
+						type="button"
+						class="font-semibold hover:bg-gray-200 px-1 py-0.5 rounded"
+						onclick={() => toggleTeamSort(sortKey)}
+					>
+						{label}{teamSortKey === sortKey ? (teamSortDir === 'asc' ? ' ↑' : ' ↓') : ' ↕'}
+					</button>
+				</th>
+			{/snippet}
+			<div class="overflow-x-auto">
+				<table class="text-sm">
+					<thead>
+						<tr>
+							{@render sortHeader('Team', 'team', 'left')}
+							{@render sortHeader('Total min', 'totalMin')}
+							{@render sortHeader('Total max', 'totalMax')}
+							{@render sortHeader('Total mean', 'totalMean')}
+							{@render sortHeader('Offense min', 'offensiveMin')}
+							{@render sortHeader('Offense max', 'offensiveMax')}
+							{@render sortHeader('Offense mean', 'offensiveMean')}
+							{@render sortHeader('Defense min', 'defensiveMin')}
+							{@render sortHeader('Defense max', 'defensiveMax')}
+							{@render sortHeader('Defense mean', 'defensiveMean')}
+							{@render sortHeader('Scenario min', 'scenarioMin')}
+							{@render sortHeader('Scenario max', 'scenarioMax')}
+							{@render sortHeader('Scenario mean', 'scenarioMean')}
+						</tr>
+					</thead>
+					<tbody>
+						{#each sortedTeamStats as stats}
+							<tr class="border-t border-gray-200">
+								<th scope="row" class="px-2 py-1 text-left font-medium">{stats.teamName}</th>
+								<td class="px-2 py-1 text-center">{fmtStat(stats.total.min)}</td>
+								<td class="px-2 py-1 text-center">{fmtStat(stats.total.max)}</td>
+								<td class="px-2 py-1 text-center">{fmtStat(stats.total.mean)}</td>
+								<td class="px-2 py-1 text-center">{fmtStat(stats.offensive.min)}</td>
+								<td class="px-2 py-1 text-center">{fmtStat(stats.offensive.max)}</td>
+								<td class="px-2 py-1 text-center">{fmtStat(stats.offensive.mean)}</td>
+								<td class="px-2 py-1 text-center">{fmtStat(stats.defensive.min)}</td>
+								<td class="px-2 py-1 text-center">{fmtStat(stats.defensive.max)}</td>
+								<td class="px-2 py-1 text-center">{fmtStat(stats.defensive.mean)}</td>
+								<td class="px-2 py-1 text-center">{fmtStat(stats.scenario.min)}</td>
+								<td class="px-2 py-1 text-center">{fmtStat(stats.scenario.max)}</td>
+								<td class="px-2 py-1 text-center">{fmtStat(stats.scenario.mean)}</td>
+							</tr>
+						{/each}
+					</tbody>
+				</table>
+			</div>
 		</div>
 	</div>
 </section>

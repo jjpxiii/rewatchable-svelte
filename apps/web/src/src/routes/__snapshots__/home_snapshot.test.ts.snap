@@ -5468,842 +5468,2433 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
         </p>
          
         <p>
-          Criteria : min / max / mean
-        </p>
-         
-        <h3>
-          ARI
-        </h3>
-         
-        <p>
-          Total : 154.00 / 154.00 / 154.00
-        </p>
-         
-        <p>
-          Offense: 88.00 / 88.00
-					/
-					88.00
-        </p>
-         
-        <p>
-          Defense: 4.00 / 4.00
-					/
-					4.00
-        </p>
-         
-        <p>
-          Scenario: 20.00 / 20.00 /
-					20.00
-        </p>
-         
-        <br />
-        <h3>
-          ATL
-        </h3>
-         
-        <p>
-          Total : 154.00 / 154.00 / 154.00
-        </p>
-         
-        <p>
-          Offense: 88.00 / 88.00
-					/
-					88.00
-        </p>
-         
-        <p>
-          Defense: 4.00 / 4.00
-					/
-					4.00
-        </p>
-         
-        <p>
-          Scenario: 20.00 / 20.00 /
-					20.00
-        </p>
-         
-        <br />
-        <h3>
-          BAL
-        </h3>
-         
-        <p>
-          Total : 130.50 / 130.50 / 130.50
-        </p>
-         
-        <p>
-          Offense: 72.00 / 72.00
-					/
-					72.00
-        </p>
-         
-        <p>
-          Defense: 9.00 / 9.00
-					/
-					9.00
-        </p>
-         
-        <p>
-          Scenario: 18.00 / 18.00 /
-					18.00
-        </p>
-         
-        <br />
-        <h3>
-          BUF
-        </h3>
-         
-        <p>
-          Total : 130.50 / 130.50 / 130.50
-        </p>
-         
-        <p>
-          Offense: 72.00 / 72.00
-					/
-					72.00
-        </p>
-         
-        <p>
-          Defense: 9.00 / 9.00
-					/
-					9.00
-        </p>
-         
-        <p>
-          Scenario: 18.00 / 18.00 /
-					18.00
-        </p>
-         
-        <br />
-        <h3>
-          CAR
-        </h3>
-         
-        <p>
-          Total : 167.50 / 167.50 / 167.50
-        </p>
-         
-        <p>
-          Offense: 95.00 / 95.00
-					/
-					95.00
-        </p>
-         
-        <p>
-          Defense: 6.00 / 6.00
-					/
-					6.00
-        </p>
-         
-        <p>
-          Scenario: 22.00 / 22.00 /
-					22.00
-        </p>
-         
-        <br />
-        <h3>
-          CHI
-        </h3>
-         
-        <p>
-          Total : 167.50 / 167.50 / 167.50
-        </p>
-         
-        <p>
-          Offense: 95.00 / 95.00
-					/
-					95.00
-        </p>
-         
-        <p>
-          Defense: 6.00 / 6.00
-					/
-					6.00
-        </p>
-         
-        <p>
-          Scenario: 22.00 / 22.00 /
-					22.00
-        </p>
-         
-        <br />
-        <h3>
-          CIN
-        </h3>
-         
-        <p>
-          Total : 141.00 / 141.00 / 141.00
-        </p>
-         
-        <p>
-          Offense: 80.00 / 80.00
-					/
-					80.00
-        </p>
-         
-        <p>
-          Defense: 10.00 / 10.00
-					/
-					10.00
-        </p>
-         
-        <p>
-          Scenario: 16.00 / 16.00 /
-					16.00
-        </p>
-         
-        <br />
-        <h3>
-          CLE
-        </h3>
-         
-        <p>
-          Total : 141.00 / 141.00 / 141.00
-        </p>
-         
-        <p>
-          Offense: 80.00 / 80.00
-					/
-					80.00
-        </p>
-         
-        <p>
-          Defense: 10.00 / 10.00
-					/
-					10.00
-        </p>
-         
-        <p>
-          Scenario: 16.00 / 16.00 /
-					16.00
-        </p>
-         
-        <br />
-        <h3>
-          DAL
-        </h3>
-         
-        <p>
-          Total : 139.50 / 139.50 / 139.50
-        </p>
-         
-        <p>
-          Offense: 76.00 / 76.00
-					/
-					76.00
-        </p>
-         
-        <p>
-          Defense: 3.00 / 3.00
-					/
-					3.00
-        </p>
-         
-        <p>
-          Scenario: 24.00 / 24.00 /
-					24.00
-        </p>
-         
-        <br />
-        <h3>
-          DEN
-        </h3>
-         
-        <p>
-          Total : 139.50 / 139.50 / 139.50
-        </p>
-         
-        <p>
-          Offense: 76.00 / 76.00
-					/
-					76.00
-        </p>
-         
-        <p>
-          Defense: 3.00 / 3.00
-					/
-					3.00
-        </p>
-         
-        <p>
-          Scenario: 24.00 / 24.00 /
-					24.00
-        </p>
-         
-        <br />
-        <h3>
-          DET
-        </h3>
-         
-        <p>
-          Total : 153.00 / 153.00 / 153.00
-        </p>
-         
-        <p>
-          Offense: 90.00 / 90.00
-					/
-					90.00
-        </p>
-         
-        <p>
-          Defense: 8.00 / 8.00
-					/
-					8.00
-        </p>
-         
-        <p>
-          Scenario: 14.00 / 14.00 /
-					14.00
-        </p>
-         
-        <br />
-        <h3>
-          GB
-        </h3>
-         
-        <p>
-          Total : 153.00 / 153.00 / 153.00
-        </p>
-         
-        <p>
-          Offense: 90.00 / 90.00
-					/
-					90.00
-        </p>
-         
-        <p>
-          Defense: 8.00 / 8.00
-					/
-					8.00
-        </p>
-         
-        <p>
-          Scenario: 14.00 / 14.00 /
-					14.00
-        </p>
-         
-        <br />
-        <h3>
-          HOU
-        </h3>
-         
-        <p>
-          Total : 156.00 / 156.00 / 156.00
-        </p>
-         
-        <p>
-          Offense: 85.00 / 85.00
-					/
-					85.00
-        </p>
-         
-        <p>
-          Defense: 5.00 / 5.00
-					/
-					5.00
-        </p>
-         
-        <p>
-          Scenario: 26.00 / 26.00 /
-					26.00
-        </p>
-         
-        <br />
-        <h3>
-          IND
-        </h3>
-         
-        <p>
-          Total : 156.00 / 156.00 / 156.00
-        </p>
-         
-        <p>
-          Offense: 85.00 / 85.00
-					/
-					85.00
-        </p>
-         
-        <p>
-          Defense: 5.00 / 5.00
-					/
-					5.00
-        </p>
-         
-        <p>
-          Scenario: 26.00 / 26.00 /
-					26.00
-        </p>
-         
-        <br />
-        <h3>
-          JAX
-        </h3>
-         
-        <p>
-          Total : 132.50 / 132.50 / 132.50
-        </p>
-         
-        <p>
-          Offense: 78.00 / 78.00
-					/
-					78.00
-        </p>
-         
-        <p>
-          Defense: 7.00 / 7.00
-					/
-					7.00
-        </p>
-         
-        <p>
-          Scenario: 12.00 / 12.00 /
-					12.00
-        </p>
-         
-        <br />
-        <h3>
-          KC
-        </h3>
-         
-        <p>
-          Total : 132.50 / 132.50 / 132.50
-        </p>
-         
-        <p>
-          Offense: 78.00 / 78.00
-					/
-					78.00
-        </p>
-         
-        <p>
-          Defense: 7.00 / 7.00
-					/
-					7.00
-        </p>
-         
-        <p>
-          Scenario: 12.00 / 12.00 /
-					12.00
-        </p>
-         
-        <br />
-        <h3>
-          LAC
-        </h3>
-         
-        <p>
-          Total : 171.50 / 171.50 / 171.50
-        </p>
-         
-        <p>
-          Offense: 92.00 / 92.00
-					/
-					92.00
-        </p>
-         
-        <p>
-          Defense: 11.00 / 11.00
-					/
-					11.00
-        </p>
-         
-        <p>
-          Scenario: 28.00 / 28.00 /
-					28.00
-        </p>
-         
-        <br />
-        <h3>
-          LAR
-        </h3>
-         
-        <p>
-          Total : 171.50 / 171.50 / 171.50
-        </p>
-         
-        <p>
-          Offense: 92.00 / 92.00
-					/
-					92.00
-        </p>
-         
-        <p>
-          Defense: 11.00 / 11.00
-					/
-					11.00
-        </p>
-         
-        <p>
-          Scenario: 28.00 / 28.00 /
-					28.00
-        </p>
-         
-        <br />
-        <h3>
-          LV
-        </h3>
-         
-        <p>
-          Total : 122.00 / 122.00 / 122.00
-        </p>
-         
-        <p>
-          Offense: 74.00 / 74.00
-					/
-					74.00
-        </p>
-         
-        <p>
-          Defense: 2.00 / 2.00
-					/
-					2.00
-        </p>
-         
-        <p>
-          Scenario: 10.00 / 10.00 /
-					10.00
-        </p>
-         
-        <br />
-        <h3>
-          MIA
-        </h3>
-         
-        <p>
-          Total : 122.00 / 122.00 / 122.00
-        </p>
-         
-        <p>
-          Offense: 74.00 / 74.00
-					/
-					74.00
-        </p>
-         
-        <p>
-          Defense: 2.00 / 2.00
-					/
-					2.00
-        </p>
-         
-        <p>
-          Scenario: 10.00 / 10.00 /
-					10.00
-        </p>
-         
-        <br />
-        <h3>
-          MIN
-        </h3>
-         
-        <p>
-          Total : 157.50 / 157.50 / 157.50
-        </p>
-         
-        <p>
-          Offense: 81.00 / 81.00
-					/
-					81.00
-        </p>
-         
-        <p>
-          Defense: 12.00 / 12.00
-					/
-					12.00
-        </p>
-         
-        <p>
-          Scenario: 30.00 / 30.00 /
-					30.00
-        </p>
-         
-        <br />
-        <h3>
-          NE
-        </h3>
-         
-        <p>
-          Total : 157.50 / 157.50 / 157.50
-        </p>
-         
-        <p>
-          Offense: 81.00 / 81.00
-					/
-					81.00
-        </p>
-         
-        <p>
-          Defense: 12.00 / 12.00
-					/
-					12.00
-        </p>
-         
-        <p>
-          Scenario: 30.00 / 30.00 /
-					30.00
-        </p>
-         
-        <br />
-        <h3>
-          NO
-        </h3>
-         
-        <p>
-          Total : 142.00 / 142.00 / 142.00
-        </p>
-         
-        <p>
-          Offense: 89.00 / 89.00
-					/
-					89.00
-        </p>
-         
-        <p>
-          Defense: 1.00 / 1.00
-					/
-					1.00
-        </p>
-         
-        <p>
-          Scenario: 8.00 / 8.00 /
-					8.00
-        </p>
-         
-        <br />
-        <h3>
-          NYG
-        </h3>
-         
-        <p>
-          Total : 142.00 / 142.00 / 142.00
-        </p>
-         
-        <p>
-          Offense: 89.00 / 89.00
-					/
-					89.00
-        </p>
-         
-        <p>
-          Defense: 1.00 / 1.00
-					/
-					1.00
-        </p>
-         
-        <p>
-          Scenario: 8.00 / 8.00 /
-					8.00
-        </p>
-         
-        <br />
-        <h3>
-          NYJ
-        </h3>
-         
-        <p>
-          Total : 163.00 / 163.00 / 163.00
-        </p>
-         
-        <p>
-          Offense: 83.00 / 83.00
-					/
-					83.00
-        </p>
-         
-        <p>
-          Defense: 13.00 / 13.00
-					/
-					13.00
-        </p>
-         
-        <p>
-          Scenario: 32.00 / 32.00 /
-					32.00
-        </p>
-         
-        <br />
-        <h3>
-          PHI
-        </h3>
-         
-        <p>
-          Total : 163.00 / 163.00 / 163.00
-        </p>
-         
-        <p>
-          Offense: 83.00 / 83.00
-					/
-					83.00
-        </p>
-         
-        <p>
-          Defense: 13.00 / 13.00
-					/
-					13.00
-        </p>
-         
-        <p>
-          Scenario: 32.00 / 32.00 /
-					32.00
-        </p>
-         
-        <br />
-        <h3>
-          PIT
-        </h3>
-         
-        <p>
-          Total : 128.50 / 128.50 / 128.50
-        </p>
-         
-        <p>
-          Offense: 77.00 / 77.00
-					/
-					77.00
-        </p>
-         
-        <p>
-          Defense: 14.00 / 14.00
-					/
-					14.00
-        </p>
-         
-        <p>
-          Scenario: 6.00 / 6.00 /
-					6.00
-        </p>
-         
-        <br />
-        <h3>
-          SEA
-        </h3>
-         
-        <p>
-          Total : 128.50 / 128.50 / 128.50
-        </p>
-         
-        <p>
-          Offense: 77.00 / 77.00
-					/
-					77.00
-        </p>
-         
-        <p>
-          Defense: 14.00 / 14.00
-					/
-					14.00
-        </p>
-         
-        <p>
-          Scenario: 6.00 / 6.00 /
-					6.00
-        </p>
-         
-        <br />
-        <h3>
-          SF
-        </h3>
-         
-        <p>
-          Total : 178.00 / 178.00 / 178.00
-        </p>
-         
-        <p>
-          Offense: 91.00 / 91.00
-					/
-					91.00
-        </p>
-         
-        <p>
-          Defense: 15.00 / 15.00
-					/
-					15.00
-        </p>
-         
-        <p>
-          Scenario: 34.00 / 34.00 /
-					34.00
-        </p>
-         
-        <br />
-        <h3>
-          TB
-        </h3>
-         
-        <p>
-          Total : 178.00 / 178.00 / 178.00
-        </p>
-         
-        <p>
-          Offense: 91.00 / 91.00
-					/
-					91.00
-        </p>
-         
-        <p>
-          Defense: 15.00 / 15.00
-					/
-					15.00
-        </p>
-         
-        <p>
-          Scenario: 34.00 / 34.00 /
-					34.00
-        </p>
-         
-        <br />
-        <h3>
-          TEN
-        </h3>
-         
-        <p>
-          Total : 130.50 / 130.50 / 130.50
-        </p>
-         
-        <p>
-          Offense: 79.00 / 79.00
-					/
-					79.00
-        </p>
-         
-        <p>
-          Defense: 16.00 / 16.00
-					/
-					16.00
-        </p>
-         
-        <p>
-          Scenario: 4.00 / 4.00 /
-					4.00
-        </p>
-         
-        <br />
-        <h3>
-          WSH
-        </h3>
-         
-        <p>
-          Total : 130.50 / 130.50 / 130.50
-        </p>
-         
-        <p>
-          Offense: 79.00 / 79.00
-					/
-					79.00
-        </p>
-         
-        <p>
-          Defense: 16.00 / 16.00
-					/
-					16.00
-        </p>
-         
-        <p>
-          Scenario: 4.00 / 4.00 /
-					4.00
-        </p>
-         
-        <br />
-        <!---->
+          Criteria : min / max / mean — click a column header to sort
+        </p>
+         
+        <div
+          class="overflow-x-auto"
+        >
+          <table
+            class="text-sm"
+          >
+            <thead>
+              <tr>
+                <th
+                  aria-sort="none"
+                  class="px-2 py-1 text-left"
+                  scope="col"
+                >
+                  <button
+                    class="font-semibold hover:bg-gray-200 px-1 py-0.5 rounded"
+                    type="button"
+                  >
+                    Team ↕
+                  </button>
+                </th>
+                <!---->
+                <th
+                  aria-sort="none"
+                  class="px-2 py-1 text-center"
+                  scope="col"
+                >
+                  <button
+                    class="font-semibold hover:bg-gray-200 px-1 py-0.5 rounded"
+                    type="button"
+                  >
+                    Total min ↕
+                  </button>
+                </th>
+                <!---->
+                <th
+                  aria-sort="none"
+                  class="px-2 py-1 text-center"
+                  scope="col"
+                >
+                  <button
+                    class="font-semibold hover:bg-gray-200 px-1 py-0.5 rounded"
+                    type="button"
+                  >
+                    Total max ↕
+                  </button>
+                </th>
+                <!---->
+                <th
+                  aria-sort="descending"
+                  class="px-2 py-1 text-center"
+                  scope="col"
+                >
+                  <button
+                    class="font-semibold hover:bg-gray-200 px-1 py-0.5 rounded"
+                    type="button"
+                  >
+                    Total mean ↓
+                  </button>
+                </th>
+                <!---->
+                <th
+                  aria-sort="none"
+                  class="px-2 py-1 text-center"
+                  scope="col"
+                >
+                  <button
+                    class="font-semibold hover:bg-gray-200 px-1 py-0.5 rounded"
+                    type="button"
+                  >
+                    Offense min ↕
+                  </button>
+                </th>
+                <!---->
+                <th
+                  aria-sort="none"
+                  class="px-2 py-1 text-center"
+                  scope="col"
+                >
+                  <button
+                    class="font-semibold hover:bg-gray-200 px-1 py-0.5 rounded"
+                    type="button"
+                  >
+                    Offense max ↕
+                  </button>
+                </th>
+                <!---->
+                <th
+                  aria-sort="none"
+                  class="px-2 py-1 text-center"
+                  scope="col"
+                >
+                  <button
+                    class="font-semibold hover:bg-gray-200 px-1 py-0.5 rounded"
+                    type="button"
+                  >
+                    Offense mean ↕
+                  </button>
+                </th>
+                <!---->
+                <th
+                  aria-sort="none"
+                  class="px-2 py-1 text-center"
+                  scope="col"
+                >
+                  <button
+                    class="font-semibold hover:bg-gray-200 px-1 py-0.5 rounded"
+                    type="button"
+                  >
+                    Defense min ↕
+                  </button>
+                </th>
+                <!---->
+                <th
+                  aria-sort="none"
+                  class="px-2 py-1 text-center"
+                  scope="col"
+                >
+                  <button
+                    class="font-semibold hover:bg-gray-200 px-1 py-0.5 rounded"
+                    type="button"
+                  >
+                    Defense max ↕
+                  </button>
+                </th>
+                <!---->
+                <th
+                  aria-sort="none"
+                  class="px-2 py-1 text-center"
+                  scope="col"
+                >
+                  <button
+                    class="font-semibold hover:bg-gray-200 px-1 py-0.5 rounded"
+                    type="button"
+                  >
+                    Defense mean ↕
+                  </button>
+                </th>
+                <!---->
+                <th
+                  aria-sort="none"
+                  class="px-2 py-1 text-center"
+                  scope="col"
+                >
+                  <button
+                    class="font-semibold hover:bg-gray-200 px-1 py-0.5 rounded"
+                    type="button"
+                  >
+                    Scenario min ↕
+                  </button>
+                </th>
+                <!---->
+                <th
+                  aria-sort="none"
+                  class="px-2 py-1 text-center"
+                  scope="col"
+                >
+                  <button
+                    class="font-semibold hover:bg-gray-200 px-1 py-0.5 rounded"
+                    type="button"
+                  >
+                    Scenario max ↕
+                  </button>
+                </th>
+                <!---->
+                <th
+                  aria-sort="none"
+                  class="px-2 py-1 text-center"
+                  scope="col"
+                >
+                  <button
+                    class="font-semibold hover:bg-gray-200 px-1 py-0.5 rounded"
+                    type="button"
+                  >
+                    Scenario mean ↕
+                  </button>
+                </th>
+                <!---->
+              </tr>
+            </thead>
+            <tbody>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  SF
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  178.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  178.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  178.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  91.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  91.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  91.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  15.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  15.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  15.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  34.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  34.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  34.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  TB
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  178.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  178.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  178.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  91.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  91.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  91.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  15.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  15.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  15.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  34.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  34.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  34.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  LAC
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  171.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  171.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  171.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  92.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  92.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  92.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  11.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  11.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  11.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  28.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  28.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  28.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  LAR
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  171.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  171.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  171.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  92.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  92.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  92.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  11.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  11.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  11.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  28.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  28.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  28.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  CAR
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  167.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  167.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  167.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  95.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  95.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  95.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  6.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  6.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  6.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  22.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  22.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  22.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  CHI
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  167.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  167.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  167.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  95.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  95.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  95.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  6.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  6.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  6.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  22.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  22.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  22.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  NYJ
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  163.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  163.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  163.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  83.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  83.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  83.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  13.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  13.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  13.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  32.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  32.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  32.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  PHI
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  163.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  163.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  163.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  83.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  83.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  83.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  13.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  13.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  13.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  32.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  32.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  32.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  MIN
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  157.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  157.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  157.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  81.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  81.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  81.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  12.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  12.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  12.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  30.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  30.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  30.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  NE
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  157.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  157.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  157.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  81.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  81.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  81.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  12.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  12.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  12.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  30.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  30.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  30.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  HOU
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  156.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  156.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  156.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  85.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  85.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  85.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  5.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  5.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  5.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  26.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  26.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  26.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  IND
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  156.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  156.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  156.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  85.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  85.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  85.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  5.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  5.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  5.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  26.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  26.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  26.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  ARI
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  154.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  154.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  154.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  88.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  88.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  88.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  4.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  4.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  4.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  20.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  20.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  20.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  ATL
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  154.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  154.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  154.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  88.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  88.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  88.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  4.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  4.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  4.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  20.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  20.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  20.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  DET
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  153.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  153.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  153.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  90.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  90.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  90.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  8.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  8.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  8.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  14.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  14.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  14.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  GB
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  153.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  153.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  153.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  90.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  90.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  90.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  8.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  8.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  8.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  14.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  14.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  14.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  NO
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  142.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  142.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  142.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  89.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  89.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  89.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  1.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  1.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  1.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  8.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  8.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  8.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  NYG
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  142.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  142.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  142.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  89.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  89.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  89.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  1.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  1.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  1.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  8.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  8.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  8.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  CIN
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  141.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  141.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  141.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  80.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  80.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  80.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  10.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  10.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  10.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  16.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  16.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  16.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  CLE
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  141.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  141.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  141.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  80.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  80.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  80.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  10.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  10.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  10.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  16.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  16.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  16.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  DAL
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  139.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  139.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  139.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  76.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  76.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  76.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  3.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  3.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  3.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  24.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  24.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  24.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  DEN
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  139.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  139.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  139.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  76.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  76.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  76.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  3.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  3.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  3.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  24.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  24.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  24.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  JAX
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  132.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  132.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  132.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  78.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  78.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  78.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  7.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  7.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  7.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  12.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  12.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  12.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  KC
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  132.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  132.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  132.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  78.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  78.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  78.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  7.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  7.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  7.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  12.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  12.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  12.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  BAL
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  130.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  130.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  130.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  72.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  72.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  72.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  9.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  9.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  9.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  18.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  18.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  18.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  BUF
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  130.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  130.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  130.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  72.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  72.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  72.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  9.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  9.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  9.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  18.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  18.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  18.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  TEN
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  130.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  130.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  130.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  79.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  79.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  79.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  16.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  16.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  16.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  4.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  4.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  4.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  WSH
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  130.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  130.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  130.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  79.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  79.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  79.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  16.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  16.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  16.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  4.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  4.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  4.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  PIT
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  128.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  128.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  128.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  77.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  77.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  77.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  14.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  14.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  14.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  6.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  6.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  6.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  SEA
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  128.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  128.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  128.50
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  77.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  77.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  77.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  14.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  14.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  14.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  6.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  6.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  6.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  LV
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  122.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  122.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  122.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  74.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  74.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  74.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  2.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  2.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  2.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  10.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  10.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  10.00
+                </td>
+              </tr>
+              <tr
+                class="border-t border-gray-200"
+              >
+                <th
+                  class="px-2 py-1 text-left font-medium"
+                  scope="row"
+                >
+                  MIA
+                </th>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  122.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  122.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  122.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  74.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  74.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  74.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  2.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  2.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  2.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  10.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  10.00
+                </td>
+                <td
+                  class="px-2 py-1 text-center"
+                >
+                  10.00
+                </td>
+              </tr>
+              
+            </tbody>
+          </table>
+        </div>
       </div>
     </div>
   </section>
