@@ -1,14 +1,5 @@
 <script lang="ts">
 	import { favorites } from '$lib/favorites';
-	import {
-		legacyDefensiveInfo,
-		legacyOffensiveInfo,
-		legacyScenarioInfo,
-		legacyTotalInfo,
-		ratingV2TotalInfo,
-		ratingV3TotalInfo
-	} from '$lib/rating-info';
-	import RatingValue from './RatingValue.svelte';
 	import type { GameStats } from '../../../../shared/types';
 
 	const { gameStats }: { gameStats: GameStats } = $props();
@@ -24,17 +15,14 @@
 			class={`w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative`}
 		>
 			<p>
-				<RatingValue label="Offensive Rating 🎯" value={gameStats.offensiveRating} info={legacyOffensiveInfo} />
+				Offensive Rating 🎯 {gameStats.offensiveRating} <br />
+				Scenario Rating 🍿 {gameStats.scenarioRating}
 				<br />
-				<RatingValue label="Scenario Rating 🍿" value={gameStats.scenarioRating} info={legacyScenarioInfo} />
+				Defensive Big Plays 🚧 {gameStats.defensiveBigPlays}
 				<br />
-				<RatingValue label="Defensive Big Plays 🚧" value={gameStats.defensiveBigPlays} info={legacyDefensiveInfo} />
+				Total Rating 🧮 {gameStats.totalRating}
 				<br />
-				<RatingValue label="Total Rating 🧮" value={gameStats.totalRating} info={legacyTotalInfo} />
-				<br />
-				<RatingValue label="Rating v2 🏆" value={gameStats.ratingsV2?.totalRating ?? '—'} info={ratingV2TotalInfo} />
-				<br />
-				<RatingValue label="Rating v3 📊" value={gameStats.ratingsV3?.rating ?? '—'} info={ratingV3TotalInfo} />
+				Rating v3 📊 {gameStats.ratingsV3?.rating ?? '—'}
 			</p>
 			<div
 				class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
