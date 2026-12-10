@@ -1,61 +1,30 @@
-# sv
+# Rewatchable Games
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+An NFL game browser that ranks games by how compelling they were to watch.
 
-## Creating a project
+## Data flow
 
-If you're seeing this, you've probably already done this step. Congrats!
+- The Cloudflare Worker in `apps/cron` runs at 07:00 UTC each day, discovers the current NFL week from ESPN, and retries pending events.
+- Once ESPN reports play-by-play, the worker analyzes the game and upserts its statistics and versioned ratings into D1.
+- The GitHub Actions workflow runs later each day, reads completed games from D1, builds the static SvelteKit site, and deploys the assets to Cloudflare Workers.
+- Favorites are stored locally in each browser. The site does not require accounts or make runtime database requests.
 
-```bash
-# create a new project in the current directory
-npx sv create
+## Local development
 
-# create a new project in my-app
-npx sv create my-app
+```sh
+pnpm install
+pnpm dev
 ```
 
-## Developing
+When no generated D1 snapshot exists, the site uses sample game data for local development.
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+## D1 setup
 
-```bash
-npm run dev
+The cron Worker uses the D1 binding in `apps/cron/wrangler.jsonc`. Apply the SQL migration and deploy the scheduled Worker with:
 
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
+```sh
+pnpm --filter data-cron migrate:remote
+pnpm --filter data-cron deploy
 ```
 
-## Building
-
-To create a production version of your app:
-
-```bash
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
-
-## Auth + Watch List (BetterAuth + D1)
-
-1. Create a D1 database:
-
-```bash
-wrangler d1 create rewatchable
-```
-
-2. Put the returned `database_id` into `wrangler.jsonc` under `d1_databases[0].database_id`.
-3. Set auth secrets:
-
-```bash
-wrangler secret put BETTER_AUTH_SECRET
-wrangler secret put BETTER_AUTH_URL
-```
-
-4. Apply migrations:
-
-```bash
-pnpm db:migrate:local
-pnpm db:migrate:remote
-```
+The daily GitHub Actions workflow requires a `CLOUDFLARE_API_TOKEN` repository secret with permission to query D1 and deploy Workers. It runs at 12:00 UTC, after the 07:00 UTC game sync.

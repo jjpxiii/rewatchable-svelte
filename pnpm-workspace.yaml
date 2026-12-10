@@ -1,3 +1,6 @@
+packages:
+  - "apps/web"
+  - "apps/cron"
 allowBuilds:
   '@tailwindcss/oxide': true
   esbuild: true

@@ -1,52 +1,43 @@
-# CLAUDE.md
-
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
-
-## Project Overview
-
-NFL "Rewatchable Games" finder — ranks NFL games by rewatchability using offensive, defensive, and scenario (drama) metrics. SvelteKit 2 frontend consuming an external API (`API_URL` env var, Deno-based backend). Deployed to Cloudflare Workers.
-
-## Commands
-
-```bash
-pnpm dev            # Dev server
-pnpm build          # Production build (Cloudflare Workers)
-pnpm preview        # Preview production build
-pnpm check          # Type-check (svelte-check)
-pnpm check:watch    # Type-check watch mode
-pnpm lint           # Prettier check + ESLint
-pnpm format         # Auto-format with Prettier
-pnpm test           # Vitest single run
-pnpm test:watch     # Vitest watch mode
-pnpm test:ui        # Vitest with UI dashboard
-```
-
-Testing uses Vitest + @testing-library/svelte + jsdom. Setup file: `vitest-setup.js`.
+# Repository guide
 
 ## Architecture
 
-**Stack:** SvelteKit 2, Svelte 5 (runes), TypeScript, Tailwind CSS 4, Vite 8, Cloudflare Workers adapter.
+The repository contains a SvelteKit site in `apps/web`, a Cloudflare scheduled
+Worker in `apps/cron`, and shared game types in `apps/shared`.
 
-**Data flow:** Server load functions (`+page.server.ts`) fetch from external API → compute ratings via `src/rating.ts` → pass to pages → client-side filtering/sorting with Svelte 5 runes (`$state`, `$derived`).
+The cron runs at 07:00 UTC. It reads the current NFL week from ESPN, stores
+discovered events as pending D1 rows, and retries pending games until ESPN
+reports play-by-play availability. Completed game statistics and versioned
+ratings are stored as JSON payloads in D1.
 
-**Key routes:**
+The static-site workflow runs at 12:00 UTC. It exports completed D1 rows to
+`apps/web/.generated/games.json`, builds the SvelteKit site with
+`adapter-static`, and deploys the generated assets. Game and season routes
+prerender from the snapshot. The site has no account or runtime database
+features; the watch list is saved in browser local storage.
 
-- `/` — Home: fetches all 2025 weeks, grid of GameCards with search/filter/sort
-- `/[year]` — Year view (2020–2025), same pattern as home
-- `/[year]/game?game=shortName` — Game detail by shortName query param
-- `/game/[game]` — Alternative game detail route by shortName path param
+## Commands
 
-**Core modules:**
+Run from the repository root:
 
-- `src/rating.ts` — Three rating functions: `computeOffensiveRating`, `computeDefensiveBigPlays`, `computeScenarioRating`. Total rating formula: `(offensive * 1.5) + (defensive * 0.5) + scenario`
-- `src/types.ts` — `GameStats` interface (main domain type with efficiency, scenario, offense, defense sub-objects)
-- `src/components/GameCard.svelte` — Game summary card (ratings display, localStorage "add to list", spoiler hover overlay)
+```sh
+pnpm dev
+pnpm check
+pnpm build
+pnpm --filter data-cron dev
+pnpm --filter data-cron deploy
+pnpm --filter data-cron migrate:remote
+```
 
-**Environment:** `API_URL` set via `$env/static/private`. Cloudflare config in `wrangler.jsonc`.
+Without a generated D1 snapshot, local web development uses sample game data.
+The production workflow sets `REQUIRE_D1_SNAPSHOT=1` so a missing export fails
+the build.
 
-## Conventions
+## Data and deployment
 
-- Svelte 5 runes: use `$state()`, `$derived()`, `$props()` — not legacy reactive stores
-- Server-side data fetching only (no client-side fetch calls)
-- Tailwind utility classes for styling (responsive grid: 1→2→4 columns)
-- ESLint + Prettier for code style
+- `apps/cron/wrangler.jsonc` defines the scheduled Worker and its D1 binding.
+- `apps/cron/migrations` contains SQL migrations applied by Wrangler.
+- Root `wrangler.jsonc` deploys the static files from `apps/web/build`.
+- `.github/workflows/static-site.yml` exports data, builds, and deploys daily.
+- Do not remove historical migrations that may already have been applied to
+  the remote D1 database.

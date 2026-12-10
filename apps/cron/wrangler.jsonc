@@ -1,0 +1,25 @@
+{
+  "name": "rewatchable-cron",
+  "account_id": "113b732aa346b9bae1f49c0180e0c146",
+  "compatibility_date": "2026-02-16",
+  "main": "index.ts",
+  "triggers": {
+    "crons": [
+      "0 7 * * *"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "rewatchable-db",
+      "database_id": "9f2157a7-451b-4853-89a8-878fcb018257",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "observability": {
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true
+    }
+  }
+}
