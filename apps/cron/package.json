@@ -5,12 +5,14 @@
   "main": "index.ts",
   "scripts": {
     "dev": "wrangler dev",
-    "test": "deno test --allow-read tests/ratings.test.ts",
+    "test": "node --test tests/ratings.test.ts",
+    "test:bun": "bun test tests/ratings.test.ts",
     "deploy": "wrangler deploy",
-    "migrate:remote": "wrangler d1 migrations apply rewatchable-db --remote --yes"
+    "migrate:remote": "wrangler d1 migrations apply rewatchable-db --remote --force"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20240506.0",
+    "@types/node": "^26.6.11",
     "typescript": "^6.0.3",
     "wrangler": "^4.143.0"
   }

@@ -1,8 +1,8 @@
-import * as path from "https://deno.land/std@0.166.0/path/mod.ts";
-import {
-  assert,
-  assertEquals,
-} from "https://deno.land/std@0.166.0/testing/asserts.ts";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { test } from "node:test";
+import { fileURLToPath } from "node:url";
 import ComputeScenarioRating, {
   computeRawTotalRatingV1,
   normalizeTotalRating,
@@ -10,39 +10,28 @@ import ComputeScenarioRating, {
 import { computeRatingV2 } from "../ratings-v2.ts";
 import type { GameStats } from "../../shared/types.ts";
 
-Deno.test("compute rating for a good match", async () => {
-  const json = await Deno.readTextFile(
-    path.join(Deno.cwd(), "tests", "assets/1.json"),
+const asset = (name: string): unknown =>
+  JSON.parse(
+    readFileSync(join(dirname(fileURLToPath(import.meta.url)), "assets", name), "utf8"),
   );
 
-  assertEquals(ComputeScenarioRating(JSON.parse(json)).scenarioRating, 1);
+test("compute rating for a good match", () => {
+  assert.equal(ComputeScenarioRating(asset("1.json") as Parameters<typeof ComputeScenarioRating>[0]).scenarioRating, 1);
 });
 
-Deno.test("compute rating for a lopsided match", async () => {
-  const json = await Deno.readTextFile(
-    path.join(Deno.cwd(), "tests", "assets/2.json"),
-  );
-
-  assertEquals(ComputeScenarioRating(JSON.parse(json)).scenarioRating, 0);
+test("compute rating for a lopsided match", () => {
+  assert.equal(ComputeScenarioRating(asset("2.json") as Parameters<typeof ComputeScenarioRating>[0]).scenarioRating, 0);
 });
 
-Deno.test("compute rating for a spectacular match", async () => {
-  const json = await Deno.readTextFile(
-    path.join(Deno.cwd(), "tests", "assets/3.json"),
-  );
-
-  assertEquals(ComputeScenarioRating(JSON.parse(json)).scenarioRating, 3);
+test("compute rating for a spectacular match", () => {
+  assert.equal(ComputeScenarioRating(asset("3.json") as Parameters<typeof ComputeScenarioRating>[0]).scenarioRating, 3);
 });
 
-Deno.test("compute rating for a balanced match", async () => {
-  const json = await Deno.readTextFile(
-    path.join(Deno.cwd(), "tests", "assets/4.json"),
-  );
-
-  assertEquals(ComputeScenarioRating(JSON.parse(json)).scenarioRating, 0);
+test("compute rating for a balanced match", () => {
+  assert.equal(ComputeScenarioRating(asset("4.json") as Parameters<typeof ComputeScenarioRating>[0]).scenarioRating, 0);
 });
 
-Deno.test("normalize V1 and V2 totals to the 1–100 scale", () => {
+test("normalize V1 and V2 totals to the 1–100 scale", () => {
   const gameStats = {
     offense: {
       offensiveBigPlays: 8,
