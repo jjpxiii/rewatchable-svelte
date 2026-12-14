@@ -34,7 +34,7 @@ jobs:
         if: github.event_name != 'schedule'
         run: |
           pnpm --filter data-cron migrate:remote
-          pnpm --filter data-cron deploy
+          pnpm --filter data-cron run deploy
       - name: Snapshot completed games from D1
         run: node apps/web/scripts/snapshot-d1.mjs
       - name: Build the static site

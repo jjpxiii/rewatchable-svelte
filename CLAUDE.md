@@ -25,7 +25,7 @@ pnpm dev
 pnpm check
 pnpm build
 pnpm --filter data-cron dev
-pnpm --filter data-cron deploy
+pnpm --filter data-cron run deploy
 pnpm --filter data-cron migrate:remote
 ```
 

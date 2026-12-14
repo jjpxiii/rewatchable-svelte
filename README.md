@@ -24,7 +24,7 @@ The cron Worker uses the D1 binding in `apps/cron/wrangler.jsonc`. Apply the SQL
 
 ```sh
 pnpm --filter data-cron migrate:remote
-pnpm --filter data-cron deploy
+pnpm --filter data-cron run deploy
 ```
 
 The daily GitHub Actions workflow requires a `CLOUDFLARE_API_TOKEN` repository secret with permission to query D1 and deploy Workers. It runs at 12:00 UTC, after the 07:00 UTC game sync.
