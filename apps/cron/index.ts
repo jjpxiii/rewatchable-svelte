@@ -38,13 +38,21 @@ export default {
       throw new Error("ESPN event discovery did not include a season and week");
     }
 
-    // Discover from week 1 every run so missed/current-season gaps heal.
+    // Discover from week 1, but skip scoreboard fetches for weeks already in
+    // D1: saves subrequests on every run once a week has been discovered.
+    const existing = await env.DB.prepare(
+      "SELECT DISTINCT week FROM game_stats WHERE season = ?",
+    ).bind(year).all<{ week: number }>();
+    const knownWeeks = new Set(existing.results.map((row) => row.week));
     const firstWeek = 1;
     const weeks = await Promise.all(
       Array.from({ length: currentWeek - firstWeek + 1 }, async (_, index) => {
         const week = firstWeek + index;
         if (week === currentWeek && currentEvents.events?.length) {
           return { week, items: currentEvents.events };
+        }
+        if (knownWeeks.has(week)) {
+          return { week, items: [] };
         }
         const response = await fetchEspn(
           `${SCOREBOARD_URL}?week=${week}&season=${year}&seasontype=${seasonType}`,
@@ -192,17 +200,24 @@ async function fetchAndComputeWeek(
   debug: boolean,
   onlyIds: Set<string>,
 ): Promise<GameStats[]> {
-  const gameStats: (GameStats | null)[] = await Promise.all(
-    [...onlyIds].map(async (id) => {
-      const resSummary = await fetchEspn(`${SUMMARY_URL}?event=${id}`);
-      if (resSummary.status === 404) return null;
+  const results: (GameStats | null)[] = [];
+  // Sequential on purpose: gentler on ESPN rate limits than firing a whole
+  // week's summaries concurrently.
+  for (const id of onlyIds) {
+    {
+      let resSummary = await fetchEspn(`${SUMMARY_URL}?event=${id}`);
+      for (let attempt = 1; attempt <= 3 && !resSummary.ok && resSummary.status !== 404; attempt++) {
+        await new Promise((resolve) => setTimeout(resolve, 500 * attempt));
+        resSummary = await fetchEspn(`${SUMMARY_URL}?event=${id}`);
+      }
+      if (resSummary.status === 404) continue;
       if (!resSummary.ok) {
         throw new Error(`ESPN summary failed for ${id}: ${resSummary.status}`);
       }
       const summary = await resSummary.json() as EspnSummary;
       const competition = summary.header?.competitions?.[0];
       // Not played yet (or no play-by-play yet): leave it pending for a later run.
-      if (!competition?.status?.type?.completed) return null;
+      if (!competition?.status?.type?.completed) continue;
 
       const competitors = competition.competitors ?? [];
       const home = competitors.find((item) => item.homeAway === "home");
@@ -225,7 +240,7 @@ async function fetchAndComputeWeek(
         ...(summary.drives?.current ? [summary.drives.current] : []),
       ];
       const plays = drives.flatMap((drive) => drive.plays ?? []);
-      if (!plays.length) return null;
+      if (!plays.length) continue;
 
       let offensiveBigPlays = 0;
       let offensiveExplosivePlays = 0;
@@ -544,12 +559,11 @@ async function fetchAndComputeWeek(
         };
         
         if (debug) console.log(JSON.stringify(gameStats));
-        return gameStats;
+        results.push(gameStats);
       }
-      return null;
-    }),
-  );
-  
-  return gameStats.filter(Boolean) as GameStats[];
+    }
+  }
+
+  return results.filter(Boolean) as GameStats[];
 }
 

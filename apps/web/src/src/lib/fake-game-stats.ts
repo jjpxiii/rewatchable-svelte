@@ -1,7 +1,5 @@
 import type { GameStats } from "../../../../shared/types.ts";
 
-export const FAKE_LAST_WEEK = 1;
-
 const matchups: Array<{ home: string; away: string }> = [
   { home: "ARI", away: "ATL" },
   { home: "BAL", away: "BUF" },
@@ -87,6 +85,11 @@ const makeGameStats = (index: number, home: string, away: string, week: number):
 
 export const fakeGameStats: GameStats[] = matchups.map((matchup, index) =>
   makeGameStats(index, matchup.home, matchup.away, 1),
+);
+
+export const FAKE_LAST_WEEK = fakeGameStats.reduce(
+  (maximum, game) => Math.max(maximum, game.week ?? 0),
+  0,
 );
 
 export const getFakeGameStats = () => fakeGameStats.slice();
