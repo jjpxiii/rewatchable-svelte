@@ -148,10 +148,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -163,28 +163,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -196,28 +196,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -229,28 +229,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -262,28 +262,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -295,22 +295,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
@@ -366,10 +366,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -381,28 +381,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -414,28 +414,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -447,28 +447,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -480,28 +480,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -513,22 +513,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
@@ -584,10 +584,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -599,28 +599,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -632,28 +632,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -665,28 +665,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -698,28 +698,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -731,22 +731,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
@@ -802,10 +802,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -817,28 +817,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -850,28 +850,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -883,28 +883,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -916,28 +916,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -949,22 +949,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
@@ -1020,10 +1020,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1035,28 +1035,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1068,28 +1068,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1101,28 +1101,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1134,28 +1134,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1167,22 +1167,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
@@ -1238,10 +1238,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1253,28 +1253,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1286,28 +1286,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1319,28 +1319,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1352,28 +1352,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1385,22 +1385,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
@@ -1456,10 +1456,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1471,28 +1471,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1504,28 +1504,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1537,28 +1537,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1570,28 +1570,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1603,22 +1603,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
@@ -1674,10 +1674,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1689,28 +1689,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1722,28 +1722,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1755,28 +1755,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1788,28 +1788,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1821,22 +1821,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
@@ -1892,10 +1892,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1907,28 +1907,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1940,28 +1940,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -1973,28 +1973,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2006,28 +2006,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2039,22 +2039,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
@@ -2110,10 +2110,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2125,28 +2125,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2158,28 +2158,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2191,28 +2191,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2224,28 +2224,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2257,22 +2257,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
@@ -2328,10 +2328,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2343,28 +2343,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2376,28 +2376,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2409,28 +2409,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2442,28 +2442,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2475,22 +2475,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
@@ -2546,10 +2546,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2561,28 +2561,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2594,28 +2594,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2627,28 +2627,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2660,28 +2660,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2693,22 +2693,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
@@ -2764,10 +2764,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2779,28 +2779,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2812,28 +2812,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2845,28 +2845,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2878,28 +2878,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2911,22 +2911,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
@@ -2982,10 +2982,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -2997,28 +2997,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -3030,28 +3030,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -3063,28 +3063,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -3096,28 +3096,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -3129,22 +3129,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
@@ -3200,10 +3200,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -3215,28 +3215,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -3248,28 +3248,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -3281,28 +3281,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -3314,28 +3314,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -3347,22 +3347,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
@@ -3418,10 +3418,10 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -3433,28 +3433,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Rating v4 🧪"
                     aria-valuemax="100"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -3466,28 +3466,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Scenario 🍿"
                     aria-valuemax="50"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -3499,28 +3499,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Tension ⚡"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -3532,28 +3532,28 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Highlights 🎞"
                     aria-valuemax="20"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
                  
-                <div
-                  class="py-0.5"
+                <span
+                  class="block py-0.5"
                 >
-                  <div
+                  <span
                     class="flex items-baseline justify-between gap-2"
                   >
                     <span>
@@ -3565,22 +3565,22 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                     >
                       —
                     </span>
-                  </div>
+                  </span>
                    
-                  <div
+                  <span
                     aria-label="Offense 🎯"
                     aria-valuemax="10"
                     aria-valuemin="0"
                     aria-valuenow="0"
-                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    class="block h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
                     role="progressbar"
                   >
-                    <div
-                      class="h-full rounded-full bg-amber-500"
+                    <span
+                      class="block h-full rounded-full bg-amber-500"
                       style="width: 0%;"
                     />
-                  </div>
-                </div>
+                  </span>
+                </span>
                 <!---->
               </p>
                
