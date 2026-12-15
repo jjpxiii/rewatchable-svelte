@@ -4,6 +4,7 @@
 
 	const { data }: PageProps = $props();
 	const v3 = $derived(data.gameStats.ratingsV3);
+	const v4 = $derived(data.gameStats.ratingsV4);
 	const fmt = (value: number | undefined) =>
 		typeof value === 'number' ? String(Math.round(value)) : '—';
 </script>
@@ -73,5 +74,21 @@ Total Rating {Math.round(
 	Scenario (max 44): {fmt(v3.components?.scenario)}
 {:else}
 	Rating v3 not available for this game.
+{/if}
+<br />
+<br />
+<h3>Rating v4</h3>
+{#if v4}
+	Rating (v4, 1–100): {Math.round(v4.rating)}
+	<br />
+	Drama (max 50): {fmt(v4.components?.drama)}
+	<br />
+	Tension (max 20): {fmt(v4.components?.tension)}
+	<br />
+	Highlights (max 20): {fmt(v4.components?.highlights)}
+	<br />
+	Offense (max 10): {fmt(v4.components?.offense)}
+{:else}
+	Rating v4 not available for this game.
 {/if}
 <br />

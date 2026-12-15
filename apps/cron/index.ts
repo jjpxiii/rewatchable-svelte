@@ -138,6 +138,8 @@ interface EspnScoreboard {
 
 interface EspnPlay {
   id?: string;
+  sequenceNumber?: string;
+  clock?: { displayValue?: string };
   text: string;
   period: { number: number };
   statYardage: number;
@@ -548,7 +550,8 @@ async function fetchAndComputeWeek(
         
         const { computeRatingV2 } = await import("./ratings-v2.ts");
         const { computeRatingV3 } = await import("./ratings-v3.ts");
-        
+        const { computeRatingV4 } = await import("./ratings-v4.ts");
+
         gameStats.ratingsV2 = {
           version: 2,
           ...computeRatingV2(v2GameStats, winprobability, plays),
@@ -556,6 +559,10 @@ async function fetchAndComputeWeek(
         gameStats.ratingsV3 = {
           version: 3,
           ...computeRatingV3(v2GameStats, winprobability, plays),
+        };
+        gameStats.ratingsV4 = {
+          version: 4,
+          ...computeRatingV4(v2GameStats, winprobability, plays),
         };
         
         if (debug) console.log(JSON.stringify(gameStats));

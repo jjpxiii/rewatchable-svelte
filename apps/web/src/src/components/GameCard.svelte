@@ -24,6 +24,8 @@
 				Total Rating 🧮 {Math.round(gameStats.totalRating)}
 				<br />
 				Rating v3 📊 {gameStats.ratingsV3 ? Math.round(gameStats.ratingsV3.rating) : '—'}
+				<br />
+				Rating v4 🎬 {gameStats.ratingsV4 ? Math.round(gameStats.ratingsV4.rating) : '—'}
 			</p>
 			<div
 				class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
