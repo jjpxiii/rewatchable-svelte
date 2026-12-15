@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
 	import GameCard from '../components/GameCard.svelte';
 	import type { GameStats } from '../../../../shared/types';
 
@@ -25,10 +26,8 @@
 		return filtered;
 	});
 
-	let gameStatsSorted = $state<GameStats[]>([]);
-
-	$effect(() => {
-		gameStatsSorted = [...gameStatsFiltered].sort((a, b) =>
+	const gameStatsSorted = $derived.by(() =>
+		[...gameStatsFiltered].sort((a, b) =>
 			sortOrder === 'offensive'
 				? b.offensiveRating - a.offensiveRating
 				: sortOrder === 'defensive'
@@ -36,8 +35,8 @@
 					: sortOrder === 'scenario'
 						? b.scenarioRating - a.scenarioRating
 						: b.totalRating - a.totalRating
-		);
-	});
+		)
+	);
 
 	const statistics = $derived.by(() => {
 		const totalRatings = gameStatsFiltered.map((game) => game.totalRating);
@@ -83,6 +82,8 @@
 		};
 	});
 
+	type StatTriple = { min: number; max: number; mean: number };
+
 	const statisticsPerTeam = $derived.by(() => {
 		const teams = [
 			'ARI',
@@ -118,7 +119,13 @@
 			'TEN',
 			'WSH'
 		];
-		const res: any[] = [];
+		const res: {
+			teamName: string;
+			total: StatTriple;
+			offensive: StatTriple;
+			defensive: StatTriple;
+			scenario: StatTriple;
+		}[] = [];
 		teams.forEach((team) => {
 			const gameStatsForTeam = data.gameStats.filter((gs) => gs.shortName.indexOf(team) > -1);
 			const totalRatings = gameStatsForTeam.map((game) => game.totalRating);
@@ -261,18 +268,16 @@
   </div> -->
 		<div>
 			<p class="grow font-bold text-xl">Year</p>
-			<a class="px-2 py-1" href="/">All</a>
-			{#each data.years as year}
-				<button
-					class="px-2 py-1 border(gray-100 2) hover:bg-gray-200"
-				>
-					<a href="/{year}">{year}</a>
+			<a class="px-2 py-1" href={resolve('/')}>All</a>
+			{#each data.years as year (year)}
+				<button class="px-2 py-1 border(gray-100 2) hover:bg-gray-200">
+					<a href={resolve('/[year]', { year: String(year) })}>{year}</a>
 				</button>
 			{/each}
 		</div>
 		<div>
 			<p class="grow font-bold text-xl">Weeks</p>
-			{#each { length: data.lastWeek + 1 }, i}
+			{#each { length: data.lastWeek + 1 }, i (i)}
 				<button
 					class="px-2 py-1 border(gray-100 2) hover:bg-gray-200 {selectedWeek === i
 						? 'bg-orange-400 text-white'
@@ -293,8 +298,14 @@
 			<p>
 				Total : {statistics.total.min} / {statistics.total.max} / {statistics.total.mean}
 			</p>
-			<p>Offense: {statistics.offensive.min} / {statistics.offensive.max} / {statistics.offensive.mean}</p>
-			<p>Defense: {statistics.defensive.min} / {statistics.defensive.max} / {statistics.defensive.mean}</p>
+			<p>
+				Offense: {statistics.offensive.min} / {statistics.offensive.max} / {statistics.offensive
+					.mean}
+			</p>
+			<p>
+				Defense: {statistics.defensive.min} / {statistics.defensive.max} / {statistics.defensive
+					.mean}
+			</p>
 			<p>
 				Scenario: {statistics.scenario.min} / {statistics.scenario.max} / {statistics.scenario.mean}
 			</p>
@@ -346,14 +357,14 @@
 		<div
 			class="grid grid-cols-1 gap-8 sm:gap-x-10! sm:grid-cols-2! lg:grid-cols-4! lg:gap-x-12! lg:gap-y-10!"
 		>
-			{#each gameStatsSorted as item}
+			{#each gameStatsSorted as item (item.id)}
 				<GameCard gameStats={item} />
 			{/each}
 		</div>
 		<div>
 			<p class="grow font-bold text-xl">Statistics by team</p>
 			<p>Criteria : min / max / mean — click a column header to sort</p>
-	{#snippet sortHeader(label: string, sortKey: string, align: 'left' | 'center' = 'center')}
+			{#snippet sortHeader(label: string, sortKey: string, align: 'left' | 'center' = 'center')}
 				<th
 					scope="col"
 					aria-sort={teamSortKey === sortKey
@@ -392,7 +403,7 @@
 						</tr>
 					</thead>
 					<tbody>
-						{#each sortedTeamStats as stats}
+						{#each sortedTeamStats as stats (stats.teamName)}
 							<tr class="border-t border-gray-200">
 								<th scope="row" class="px-2 py-1 text-left font-medium">{stats.teamName}</th>
 								<td class="px-2 py-1 text-center">{fmtStat(stats.total.min)}</td>

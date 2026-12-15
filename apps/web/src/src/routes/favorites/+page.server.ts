@@ -1,7 +1,7 @@
-import type { PageServerLoad } from "./$types";
-import { getAllGames, getLastWeek } from "$lib/game-data.server";
+import type { PageServerLoad } from './$types';
+import { getAllGames, getLastWeek } from '#lib/game-data.server';
 
 export const load: PageServerLoad = () => {
-  const gameStats = getAllGames();
-  return { gameStats, lastWeek: getLastWeek(gameStats) };
+	const gameStats = getAllGames();
+	return { gameStats, lastWeek: getLastWeek(gameStats) };
 };

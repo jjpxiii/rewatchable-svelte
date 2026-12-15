@@ -1,13 +1,18 @@
-// @ts-nocheck
-import { defineConfig } from "typescript-eslint";
-export default defineConfig({
-  env: {
-    node: true,
-    es2022: true,
-  },
-  parserOptions: {
-    ecmaVersion: "latest",
-    sourceType: "module",
-    lib: ["es2022"],
-  },
-});
+import svelte from 'eslint-plugin-svelte';
+import tseslint from 'typescript-eslint';
+
+export default tseslint.config(
+	{
+		ignores: ['build/**', '.svelte-kit/**', '.generated/**', 'node_modules/**']
+	},
+	...tseslint.configs.recommended,
+	...svelte.configs['flat/recommended'],
+	{
+		files: ['**/*.svelte'],
+		languageOptions: {
+			parserOptions: {
+				parser: tseslint.parser
+			}
+		}
+	}
+);

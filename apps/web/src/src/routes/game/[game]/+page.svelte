@@ -28,7 +28,10 @@ Big Plays {data.gameStats.offense.offensiveBigPlays}
 Total Yards {data.gameStats.offense.totalYards}
 <br />
 Explosive Play rate
-{((data.gameStats.offense.offensiveExplosivePlays / data.gameStats.offense.totalPlays) * 100).toFixed(2)}
+{(
+	(data.gameStats.offense.offensiveExplosivePlays / data.gameStats.offense.totalPlays) *
+	100
+).toFixed(2)}
 <br />
 Big Play rate
 {((data.gameStats.offense.offensiveBigPlays / data.gameStats.offense.totalPlays) * 100).toFixed(2)}

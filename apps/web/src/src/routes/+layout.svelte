@@ -1,7 +1,8 @@
 <script lang="ts">
 	import '../app.css';
 	import { onMount } from 'svelte';
-	import { favorites } from '$lib/favorites';
+	import { resolve } from '$app/paths';
+	import { favorites } from '#lib/favorites';
 
 	const { children } = $props() as { children: import('svelte').Snippet };
 	onMount(() => favorites.initialize());
@@ -10,10 +11,10 @@
 <div class="app">
 	<!-- <Header /> -->
 	<nav class="flex items-center justify-between gap-4 py-4">
-		<a href="/" class="text-lg font-semibold text-gray-900 hover:text-amber-700">
+		<a href={resolve('/')} class="text-lg font-semibold text-gray-900 hover:text-amber-700">
 			Rewatchable Games
 		</a>
-		<a href="/favorites" class="text-sm font-medium text-amber-700 hover:text-amber-800">
+		<a href={resolve('/favorites')} class="text-sm font-medium text-amber-700 hover:text-amber-800">
 			Watch list ({$favorites.length})
 		</a>
 	</nav>

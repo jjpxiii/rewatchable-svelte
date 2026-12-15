@@ -18,6 +18,15 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
           All
         </a>
          
+        <button
+          class="px-2 py-1 border(gray-100 2) hover:bg-gray-200"
+        >
+          <a
+            href="/2025"
+          >
+            2025
+          </a>
+        </button>
         <!---->
       </div>
        

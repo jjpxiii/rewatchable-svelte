@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { favorites } from '$lib/favorites';
+	import { resolve } from '$app/paths';
+	import { favorites } from '#lib/favorites';
 	import type { GameStats } from '../../../../shared/types';
 
 	const { gameStats }: { gameStats: GameStats } = $props();
@@ -10,9 +11,9 @@
 </script>
 
 <div class="group relative" data-testid="game-card">
-	<a href={`/game/${gameStats.id}`} class="block">
+	<a href={resolve('/game/[game]', { game: gameStats.id })} class="block">
 		<div
-			class={`w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative`}
+			class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
 		>
 			<p>
 				Offensive Rating 🎯 {Math.round(gameStats.offensiveRating)} <br />

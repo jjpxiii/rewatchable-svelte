@@ -1,7 +1,7 @@
 {
   "name": "rewatchablegames-svelte",
   "private": true,
-  "packageManager": "pnpm@11.5.2",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "dev": "pnpm --filter web-app dev",
     "build": "pnpm --filter web-app build",
