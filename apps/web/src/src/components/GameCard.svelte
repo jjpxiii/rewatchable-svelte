@@ -2,11 +2,13 @@
 	import { resolve } from '$app/paths';
 	import { favorites } from '#lib/favorites';
 	import RatingRing from './RatingRing.svelte';
+	import { effectivePillars } from '#lib/v4-pillars';
 	import type { GameStats } from '../../../../shared/types';
 
 	const { gameStats }: { gameStats: GameStats } = $props();
 
 	const v4Rating = $derived(gameStats.ratingsV4?.rating);
+	const pillars = $derived(effectivePillars(gameStats.ratingsV4?.components));
 	const v4TierClass = $derived(
 		v4Rating === undefined
 			? 'text-gray-400'
@@ -39,29 +41,29 @@
 				<RatingRing
 					emoji="🍿"
 					label="Scenario"
-					value={gameStats.ratingsV4?.components?.drama}
-					max={50}
+					value={pillars?.drama.value ?? gameStats.ratingsV4?.components?.drama}
+					max={pillars?.drama.max ?? 50}
 					color="#f59e0b"
 				/>
 				<RatingRing
 					emoji="⚡"
 					label="Tension"
-					value={gameStats.ratingsV4?.components?.tension}
-					max={20}
+					value={pillars?.tension.value ?? gameStats.ratingsV4?.components?.tension}
+					max={pillars?.tension.max ?? 20}
 					color="#06b6d4"
 				/>
 				<RatingRing
 					emoji="🎞"
 					label="Highlights"
-					value={gameStats.ratingsV4?.components?.highlights}
-					max={20}
+					value={pillars?.highlights.value ?? gameStats.ratingsV4?.components?.highlights}
+					max={pillars?.highlights.max ?? 20}
 					color="#8b5cf6"
 				/>
 				<RatingRing
 					emoji="🎯"
 					label="Offense"
-					value={gameStats.ratingsV4?.components?.offense}
-					max={10}
+					value={pillars?.offense.value ?? gameStats.ratingsV4?.components?.offense}
+					max={pillars?.offense.max ?? 10}
 					color="#22c55e"
 				/>
 			</div>

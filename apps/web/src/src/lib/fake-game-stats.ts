@@ -46,7 +46,8 @@ const makeGameStats = (index: number, home: string, away: string, week: number):
 				drama: scenarioRating,
 				tension: ((index * 7) % 20) + 1,
 				highlights: Math.min(20, defensiveRating),
-				offense: Math.min(10, offensiveRating / 10)
+				offense: Math.min(10, offensiveRating / 10),
+				offenseQualityGate: 0.45 + 0.55 * Math.min(1, Math.min(10, offensiveRating / 10) / 16)
 			}
 		},
 		scenario: {

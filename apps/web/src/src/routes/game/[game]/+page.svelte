@@ -1,11 +1,13 @@
 <script lang="ts">
 	import { computeDefensiveBigPlays, computeOffensiveRating } from '../../../rating';
 	import RatingRing from '../../../components/RatingRing.svelte';
+	import { effectivePillars } from '#lib/v4-pillars';
 	import type { PageProps } from './$types';
 
 	const { data }: PageProps = $props();
 	const v3 = $derived(data.gameStats.ratingsV3);
 	const v4 = $derived(data.gameStats.ratingsV4);
+	const v4Pillars = $derived(effectivePillars(v4?.components));
 	const fmt = (value: number | undefined) =>
 		typeof value === 'number' ? String(Math.round(value)) : '—';
 </script>
@@ -85,26 +87,32 @@ Total Rating {Math.round(
 		<span class="text-sm text-gray-500">(1–100)</span>
 	</div>
 	<div class="mt-2 flex max-w-md justify-between">
-		<RatingRing emoji="🍿" label="Scenario" value={v4.components?.drama} max={50} color="#f59e0b" />
+		<RatingRing
+			emoji="🍿"
+			label="Scenario"
+			value={v4Pillars?.drama.value ?? v4.components?.drama}
+			max={v4Pillars?.drama.max ?? 50}
+			color="#f59e0b"
+		/>
 		<RatingRing
 			emoji="⚡"
 			label="Tension"
-			value={v4.components?.tension}
-			max={20}
+			value={v4Pillars?.tension.value ?? v4.components?.tension}
+			max={v4Pillars?.tension.max ?? 20}
 			color="#06b6d4"
 		/>
 		<RatingRing
 			emoji="🎞"
 			label="Highlights"
-			value={v4.components?.highlights}
-			max={20}
+			value={v4Pillars?.highlights.value ?? v4.components?.highlights}
+			max={v4Pillars?.highlights.max ?? 20}
 			color="#8b5cf6"
 		/>
 		<RatingRing
 			emoji="🎯"
 			label="Offense"
-			value={v4.components?.offense}
-			max={10}
+			value={v4Pillars?.offense.value ?? v4.components?.offense}
+			max={v4Pillars?.offense.max ?? 10}
 			color="#22c55e"
 		/>
 	</div>
