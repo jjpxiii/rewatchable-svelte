@@ -1,10 +1,23 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import { favorites } from '#lib/favorites';
-	import RatingBar from './RatingBar.svelte';
+	import RatingRing from './RatingRing.svelte';
 	import type { GameStats } from '../../../../shared/types';
 
 	const { gameStats }: { gameStats: GameStats } = $props();
+
+	const v4Rating = $derived(gameStats.ratingsV4?.rating);
+	const v4TierClass = $derived(
+		v4Rating === undefined
+			? 'text-gray-400'
+			: v4Rating >= 70
+				? 'text-emerald-500'
+				: v4Rating >= 50
+					? 'text-amber-500'
+					: v4Rating >= 30
+						? 'text-orange-600'
+						: 'text-red-500'
+	);
 
 	const isFavorite = $derived.by(() => $favorites.includes(gameStats.id));
 
@@ -16,17 +29,42 @@
 		<div
 			class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
 		>
-			<p>
-				<RatingBar label="Rating v4 🧪" value={gameStats.ratingsV4?.rating} max={100} />
-				<RatingBar label="Scenario 🍿" value={gameStats.ratingsV4?.components?.drama} max={50} />
-				<RatingBar label="Tension ⚡" value={gameStats.ratingsV4?.components?.tension} max={20} />
-				<RatingBar
-					label="Highlights 🎞"
+			<div class="flex items-baseline gap-2 px-2 pt-2">
+				<span class="text-4xl font-extrabold {v4TierClass}">
+					{v4Rating === undefined ? '—' : Math.round(v4Rating)}
+				</span>
+				<span class="text-sm font-medium text-gray-500">🧪 Rating v4</span>
+			</div>
+			<div class="flex justify-between px-2 pb-2 pt-1">
+				<RatingRing
+					emoji="🍿"
+					label="Scenario"
+					value={gameStats.ratingsV4?.components?.drama}
+					max={50}
+					color="#f59e0b"
+				/>
+				<RatingRing
+					emoji="⚡"
+					label="Tension"
+					value={gameStats.ratingsV4?.components?.tension}
+					max={20}
+					color="#06b6d4"
+				/>
+				<RatingRing
+					emoji="🎞"
+					label="Highlights"
 					value={gameStats.ratingsV4?.components?.highlights}
 					max={20}
+					color="#8b5cf6"
 				/>
-				<RatingBar label="Offense 🎯" value={gameStats.ratingsV4?.components?.offense} max={10} />
-			</p>
+				<RatingRing
+					emoji="🎯"
+					label="Offense"
+					value={gameStats.ratingsV4?.components?.offense}
+					max={10}
+					color="#22c55e"
+				/>
+			</div>
 			<div
 				class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
 			>
