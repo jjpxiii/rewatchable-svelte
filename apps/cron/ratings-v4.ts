@@ -21,6 +21,7 @@ export interface RatingV4 {
     scoring: number;
     yardsPerPlay: number;
     offenseQualityGate: number;
+    loserQualityBonus: number;
   };
 }
 
@@ -258,6 +259,9 @@ export function computeRatingV4(
   );
 
   // Blowout ceiling: decided before the 4th quarter, big final margin.
+  // Softened when the loser still played well (their QB rating): losing
+  // big to an elite team despite a strong offensive day is more rewatchable
+  // than being non-competitive at 40-3 with a poor QB performance.
   const decidedEarly = probabilities.some((item, index) => {
     const winnerWp = homeWon ? item.probability : 1 - item.probability;
     if (winnerWp < 0.95) return false;
@@ -265,8 +269,14 @@ export function computeRatingV4(
       (index < probabilities.length * 0.75 ? 3 : 4);
     return period < 4;
   });
+  const loserQbr = homeWon
+    ? finiteOrZero(offense?.awayQBR)
+    : finiteOrZero(offense?.homeQBR);
+  const loserQualityBonus = decidedEarly && margin >= 21
+    ? scale(loserQbr, 60, 120, 15)
+    : 0;
   if (decidedEarly && margin >= 21) {
-    rating = Math.min(rating, 40);
+    rating = Math.min(rating, Math.round(40 + loserQualityBonus));
   }
 
   return {
@@ -290,6 +300,7 @@ export function computeRatingV4(
       scoring,
       yardsPerPlay,
       offenseQualityGate,
+      loserQualityBonus,
     },
   };
 }

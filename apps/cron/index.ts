@@ -548,14 +548,9 @@ async function fetchAndComputeWeek(
           },
         };
         
-        const { computeRatingV2 } = await import("./ratings-v2.ts");
         const { computeRatingV3 } = await import("./ratings-v3.ts");
         const { computeRatingV4 } = await import("./ratings-v4.ts");
 
-        gameStats.ratingsV2 = {
-          version: 2,
-          ...computeRatingV2(v2GameStats, winprobability, plays),
-        };
         gameStats.ratingsV3 = {
           version: 3,
           ...computeRatingV3(v2GameStats, winprobability, plays),

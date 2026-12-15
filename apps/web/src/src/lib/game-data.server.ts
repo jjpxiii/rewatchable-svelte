@@ -1,30 +1,23 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { GameStats } from '../../../../shared/types.ts';
+import { computeDefensiveBigPlays, computeOffensiveRating } from '../rating';
 import { getFakeGameStats } from '#lib/fake-game-stats';
 
 interface StoredGame extends GameStats {
-	ratingsV2?: {
-		offensiveRating?: number;
-		defensiveRating?: number;
-		scenarioRating?: number;
-		totalRating?: number;
-	};
 	ratingsV3?: { rating?: number };
+	ratingsV4?: { rating?: number };
 }
 
 const snapshotPath = resolve(process.cwd(), '.generated/games.json');
 let cachedGames: GameStats[] | undefined;
 
 function normalizeGame(game: StoredGame): GameStats {
-	const offensiveRating = game.offensiveRating ?? game.ratingsV2?.offensiveRating ?? 0;
-	const defensiveBigPlays = game.defensiveBigPlays ?? game.ratingsV2?.defensiveRating ?? 0;
-	const scenarioRating =
-		game.scenarioRating ?? game.ratingsV2?.scenarioRating ?? game.scenario?.scenarioRating ?? 0;
+	const offensiveRating = game.offensiveRating ?? computeOffensiveRating(game);
+	const defensiveBigPlays = game.defensiveBigPlays ?? computeDefensiveBigPlays(game);
+	const scenarioRating = game.scenarioRating ?? game.scenario?.scenarioRating ?? 0;
 	const totalRating =
-		game.totalRating ??
-		game.ratingsV2?.totalRating ??
-		offensiveRating * 1.5 + defensiveBigPlays * 0.5 + scenarioRating;
+		game.totalRating ?? offensiveRating * 1.5 + defensiveBigPlays * 0.5 + scenarioRating;
 
 	return { ...game, offensiveRating, defensiveBigPlays, scenarioRating, totalRating };
 }

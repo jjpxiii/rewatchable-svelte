@@ -7,7 +7,6 @@ import ComputeScenarioRating, {
   computeRawTotalRatingV1,
   normalizeTotalRating,
 } from "../ratings.ts";
-import { computeRatingV2 } from "../ratings-v2.ts";
 import { computeRatingV4 } from "../ratings-v4.ts";
 import type { GameStats } from "../../shared/types.ts";
 
@@ -32,7 +31,7 @@ test("compute rating for a balanced match", () => {
   assert.equal(ComputeScenarioRating(asset("4.json") as Parameters<typeof ComputeScenarioRating>[0]).scenarioRating, 0);
 });
 
-test("normalize V1 and V2 totals to the 1–100 scale", () => {
+test("normalize V1 totals to the 1–100 scale", () => {
   const gameStats = {
     offense: {
       offensiveBigPlays: 8,
@@ -64,13 +63,8 @@ test("normalize V1 and V2 totals to the 1–100 scale", () => {
   } as GameStats;
 
   const v1Total = normalizeTotalRating(computeRawTotalRatingV1(gameStats));
-  const v2Total = computeRatingV2(gameStats, [
-    { homeWinPercentage: 0.2, sequenceNumber: 1 },
-    { homeWinPercentage: 0.8, sequenceNumber: 2 },
-  ]).totalRating;
 
   assert(v1Total >= 1 && v1Total <= 100);
-  assert(v2Total >= 1 && v2Total <= 100);
   assert(normalizeTotalRating(20) > normalizeTotalRating(10));
 });
 
@@ -152,8 +146,14 @@ test("v4 caps early blowouts at 40 despite explosive offense", () => {
     { homeWinPercentage: 0.99, playId: "3" },
     { homeWinPercentage: 0.99, playId: "4" },
   ];
-  const result = computeRatingV4(v4Stats({ margin: 35 }), probabilities, plays);
-  assert(result.rating <= 40, `expected <= 40, got ${result.rating}`);
+  const result = computeRatingV4(
+    v4Stats({ margin: 35, awayQBR: 70 }),
+    probabilities,
+    plays,
+  );
+  // Cap is 40 + loser-quality bonus (loser QB 70 -> +2.5 -> cap 43).
+  assert(result.rating <= 43, `expected <= 43, got ${result.rating}`);
+  assert(result.components.loserQualityBonus > 0);
   // Only the first play was competitive (WP 0.85); later explosives excluded.
   assert.equal(result.components.competitiveExplosivePlays, 1);
 });
