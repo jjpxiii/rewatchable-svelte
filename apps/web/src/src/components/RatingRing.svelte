@@ -10,9 +10,7 @@
 	const { emoji, label, value, max, color }: Props = $props();
 
 	const pct = $derived(value === undefined ? 0 : Math.min(100, Math.max(0, (value / max) * 100)));
-	// One decimal when needed: pillar values cluster near their max (e.g.
-	// tension 19.7-19.9), and integer rounding would hide sort ordering.
-	const display = $derived(value === undefined ? '—' : String(Math.round(value * 10) / 10));
+	const display = $derived(value === undefined ? '—' : String(Math.round(value)));
 </script>
 
 <div class="flex w-14 flex-col items-center">

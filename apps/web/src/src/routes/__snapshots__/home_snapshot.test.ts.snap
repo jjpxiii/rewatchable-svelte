@@ -330,7 +330,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                   class="flex w-14 flex-col items-center"
                 >
                   <svg
-                    aria-label="Offense: 9.1/10"
+                    aria-label="Offense: 9/10"
                     class="h-14 w-14"
                     role="img"
                     viewBox="0 0 36 36"
@@ -364,7 +364,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                       x="18"
                       y="18"
                     >
-                      9.1
+                      9
                     </text>
                   </svg>
                    
@@ -605,7 +605,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                   class="flex w-14 flex-col items-center"
                 >
                   <svg
-                    aria-label="Offense: 9.2/10"
+                    aria-label="Offense: 9/10"
                     class="h-14 w-14"
                     role="img"
                     viewBox="0 0 36 36"
@@ -639,7 +639,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                       x="18"
                       y="18"
                     >
-                      9.2
+                      9
                     </text>
                   </svg>
                    
@@ -880,7 +880,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                   class="flex w-14 flex-col items-center"
                 >
                   <svg
-                    aria-label="Offense: 9.5/10"
+                    aria-label="Offense: 10/10"
                     class="h-14 w-14"
                     role="img"
                     viewBox="0 0 36 36"
@@ -914,7 +914,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                       x="18"
                       y="18"
                     >
-                      9.5
+                      10
                     </text>
                   </svg>
                    
@@ -1155,7 +1155,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                   class="flex w-14 flex-col items-center"
                 >
                   <svg
-                    aria-label="Offense: 8.3/10"
+                    aria-label="Offense: 8/10"
                     class="h-14 w-14"
                     role="img"
                     viewBox="0 0 36 36"
@@ -1189,7 +1189,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                       x="18"
                       y="18"
                     >
-                      8.3
+                      8
                     </text>
                   </svg>
                    
@@ -1430,7 +1430,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                   class="flex w-14 flex-col items-center"
                 >
                   <svg
-                    aria-label="Offense: 8.1/10"
+                    aria-label="Offense: 8/10"
                     class="h-14 w-14"
                     role="img"
                     viewBox="0 0 36 36"
@@ -1464,7 +1464,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                       x="18"
                       y="18"
                     >
-                      8.1
+                      8
                     </text>
                   </svg>
                    
@@ -1705,7 +1705,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                   class="flex w-14 flex-col items-center"
                 >
                   <svg
-                    aria-label="Offense: 8.5/10"
+                    aria-label="Offense: 9/10"
                     class="h-14 w-14"
                     role="img"
                     viewBox="0 0 36 36"
@@ -1739,7 +1739,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                       x="18"
                       y="18"
                     >
-                      8.5
+                      9
                     </text>
                   </svg>
                    
@@ -2255,7 +2255,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                   class="flex w-14 flex-col items-center"
                 >
                   <svg
-                    aria-label="Offense: 8.8/10"
+                    aria-label="Offense: 9/10"
                     class="h-14 w-14"
                     role="img"
                     viewBox="0 0 36 36"
@@ -2289,7 +2289,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                       x="18"
                       y="18"
                     >
-                      8.8
+                      9
                     </text>
                   </svg>
                    
@@ -2805,7 +2805,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                   class="flex w-14 flex-col items-center"
                 >
                   <svg
-                    aria-label="Offense: 8.9/10"
+                    aria-label="Offense: 9/10"
                     class="h-14 w-14"
                     role="img"
                     viewBox="0 0 36 36"
@@ -2839,7 +2839,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                       x="18"
                       y="18"
                     >
-                      8.9
+                      9
                     </text>
                   </svg>
                    
@@ -3080,7 +3080,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                   class="flex w-14 flex-col items-center"
                 >
                   <svg
-                    aria-label="Offense: 7.6/10"
+                    aria-label="Offense: 8/10"
                     class="h-14 w-14"
                     role="img"
                     viewBox="0 0 36 36"
@@ -3114,7 +3114,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                       x="18"
                       y="18"
                     >
-                      7.6
+                      8
                     </text>
                   </svg>
                    
@@ -3355,7 +3355,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                   class="flex w-14 flex-col items-center"
                 >
                   <svg
-                    aria-label="Offense: 7.8/10"
+                    aria-label="Offense: 8/10"
                     class="h-14 w-14"
                     role="img"
                     viewBox="0 0 36 36"
@@ -3389,7 +3389,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                       x="18"
                       y="18"
                     >
-                      7.8
+                      8
                     </text>
                   </svg>
                    
@@ -3630,7 +3630,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                   class="flex w-14 flex-col items-center"
                 >
                   <svg
-                    aria-label="Offense: 7.9/10"
+                    aria-label="Offense: 8/10"
                     class="h-14 w-14"
                     role="img"
                     viewBox="0 0 36 36"
@@ -3664,7 +3664,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                       x="18"
                       y="18"
                     >
-                      7.9
+                      8
                     </text>
                   </svg>
                    
@@ -3905,7 +3905,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                   class="flex w-14 flex-col items-center"
                 >
                   <svg
-                    aria-label="Offense: 7.2/10"
+                    aria-label="Offense: 7/10"
                     class="h-14 w-14"
                     role="img"
                     viewBox="0 0 36 36"
@@ -3939,7 +3939,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                       x="18"
                       y="18"
                     >
-                      7.2
+                      7
                     </text>
                   </svg>
                    
@@ -4180,7 +4180,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                   class="flex w-14 flex-col items-center"
                 >
                   <svg
-                    aria-label="Offense: 7.7/10"
+                    aria-label="Offense: 8/10"
                     class="h-14 w-14"
                     role="img"
                     viewBox="0 0 36 36"
@@ -4214,7 +4214,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                       x="18"
                       y="18"
                     >
-                      7.7
+                      8
                     </text>
                   </svg>
                    
@@ -4455,7 +4455,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                   class="flex w-14 flex-col items-center"
                 >
                   <svg
-                    aria-label="Offense: 7.4/10"
+                    aria-label="Offense: 7/10"
                     class="h-14 w-14"
                     role="img"
                     viewBox="0 0 36 36"
@@ -4489,7 +4489,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                       x="18"
                       y="18"
                     >
-                      7.4
+                      7
                     </text>
                   </svg>
                    
