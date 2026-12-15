@@ -26,13 +26,20 @@
 		return filtered;
 	});
 
-	const v4SortValue = (game: GameStats): number =>
+	const v4Primary = (game: GameStats): number =>
 		sortOrder === 'v4'
 			? (game.ratingsV4?.rating ?? -1)
 			: (game.ratingsV4?.components?.[sortOrder] ?? -1);
+	// Tie-break: overall rating for pillar sorts, highlights for the rating sort itself.
+	const v4Secondary = (game: GameStats): number =>
+		sortOrder === 'v4'
+			? (game.ratingsV4?.components?.highlights ?? -1)
+			: (game.ratingsV4?.rating ?? -1);
 
 	const gameStatsSorted = $derived.by(() =>
-		[...gameStatsFiltered].sort((a, b) => v4SortValue(b) - v4SortValue(a))
+		[...gameStatsFiltered].sort(
+			(a, b) => v4Primary(b) - v4Primary(a) || v4Secondary(b) - v4Secondary(a)
+		)
 	);
 
 	const statistics = $derived.by(() => {
