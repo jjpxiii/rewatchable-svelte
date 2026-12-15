@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import { favorites } from '#lib/favorites';
+	import RatingBar from './RatingBar.svelte';
 	import type { GameStats } from '../../../../shared/types';
 
 	const { gameStats }: { gameStats: GameStats } = $props();
@@ -16,16 +17,15 @@
 			class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
 		>
 			<p>
-				Offensive Rating 🎯 {Math.round(gameStats.offensiveRating)} <br />
-				Scenario Rating 🍿 {Math.round(gameStats.scenarioRating)}
-				<br />
-				Defensive Big Plays 🚧 {Math.round(gameStats.defensiveBigPlays)}
-				<br />
-				Total Rating 🧮 {Math.round(gameStats.totalRating)}
-				<br />
-				Rating v3 📊 {gameStats.ratingsV3 ? Math.round(gameStats.ratingsV3.rating) : '—'}
-				<br />
-				Rating v4 🧪 {gameStats.ratingsV4 ? Math.round(gameStats.ratingsV4.rating) : '—'}
+				<RatingBar label="Rating v4 🧪" value={gameStats.ratingsV4?.rating} max={100} />
+				<RatingBar label="Scenario 🍿" value={gameStats.ratingsV4?.components?.drama} max={50} />
+				<RatingBar label="Tension ⚡" value={gameStats.ratingsV4?.components?.tension} max={20} />
+				<RatingBar
+					label="Highlights 🎞"
+					value={gameStats.ratingsV4?.components?.highlights}
+					max={20}
+				/>
+				<RatingBar label="Offense 🎯" value={gameStats.ratingsV4?.components?.offense} max={10} />
 			</p>
 			<div
 				class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"

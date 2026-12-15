@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { computeDefensiveBigPlays, computeOffensiveRating } from '../../../rating';
+	import RatingBar from '../../../components/RatingBar.svelte';
 	import type { PageProps } from './$types';
 
 	const { data }: PageProps = $props();
@@ -79,15 +80,11 @@ Total Rating {Math.round(
 <br />
 <h3>Rating v4 🧪</h3>
 {#if v4}
-	Rating (v4, 1–100): {Math.round(v4.rating)}
-	<br />
-	Drama (max 50): {fmt(v4.components?.drama)}
-	<br />
-	Tension (max 20): {fmt(v4.components?.tension)}
-	<br />
-	Highlights (max 20): {fmt(v4.components?.highlights)}
-	<br />
-	Offense (max 10): {fmt(v4.components?.offense)}
+	<RatingBar label="Rating (v4, 1–100) 🧪" value={v4.rating} max={100} />
+	<RatingBar label="Scenario 🍿 (drama)" value={v4.components?.drama} max={50} />
+	<RatingBar label="Tension ⚡" value={v4.components?.tension} max={20} />
+	<RatingBar label="Highlights 🎞" value={v4.components?.highlights} max={20} />
+	<RatingBar label="Offense 🎯" value={v4.components?.offense} max={10} />
 {:else}
 	Rating v4 not available for this game.
 {/if}

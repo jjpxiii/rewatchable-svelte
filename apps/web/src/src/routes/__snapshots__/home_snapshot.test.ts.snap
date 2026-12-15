@@ -148,17 +148,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 91 
-                <br />
-                 Scenario Rating 🍿 34 
-                <br />
-                 Defensive Big Plays 🚧 15 
-                <br />
-                 Total Rating 🧮 178 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
@@ -213,17 +366,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 92 
-                <br />
-                 Scenario Rating 🍿 28 
-                <br />
-                 Defensive Big Plays 🚧 11 
-                <br />
-                 Total Rating 🧮 172 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
@@ -278,17 +584,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 95 
-                <br />
-                 Scenario Rating 🍿 22 
-                <br />
-                 Defensive Big Plays 🚧 6 
-                <br />
-                 Total Rating 🧮 168 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
@@ -343,17 +802,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 83 
-                <br />
-                 Scenario Rating 🍿 32 
-                <br />
-                 Defensive Big Plays 🚧 13 
-                <br />
-                 Total Rating 🧮 163 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
@@ -408,17 +1020,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 81 
-                <br />
-                 Scenario Rating 🍿 30 
-                <br />
-                 Defensive Big Plays 🚧 12 
-                <br />
-                 Total Rating 🧮 158 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
@@ -473,17 +1238,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 85 
-                <br />
-                 Scenario Rating 🍿 26 
-                <br />
-                 Defensive Big Plays 🚧 5 
-                <br />
-                 Total Rating 🧮 156 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
@@ -538,17 +1456,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 88 
-                <br />
-                 Scenario Rating 🍿 20 
-                <br />
-                 Defensive Big Plays 🚧 4 
-                <br />
-                 Total Rating 🧮 154 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
@@ -603,17 +1674,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 90 
-                <br />
-                 Scenario Rating 🍿 14 
-                <br />
-                 Defensive Big Plays 🚧 8 
-                <br />
-                 Total Rating 🧮 153 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
@@ -668,17 +1892,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 89 
-                <br />
-                 Scenario Rating 🍿 8 
-                <br />
-                 Defensive Big Plays 🚧 1 
-                <br />
-                 Total Rating 🧮 142 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
@@ -733,17 +2110,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 80 
-                <br />
-                 Scenario Rating 🍿 16 
-                <br />
-                 Defensive Big Plays 🚧 10 
-                <br />
-                 Total Rating 🧮 141 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
@@ -798,17 +2328,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 76 
-                <br />
-                 Scenario Rating 🍿 24 
-                <br />
-                 Defensive Big Plays 🚧 3 
-                <br />
-                 Total Rating 🧮 140 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
@@ -863,17 +2546,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 78 
-                <br />
-                 Scenario Rating 🍿 12 
-                <br />
-                 Defensive Big Plays 🚧 7 
-                <br />
-                 Total Rating 🧮 133 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
@@ -928,17 +2764,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 72 
-                <br />
-                 Scenario Rating 🍿 18 
-                <br />
-                 Defensive Big Plays 🚧 9 
-                <br />
-                 Total Rating 🧮 131 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
@@ -993,17 +2982,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 79 
-                <br />
-                 Scenario Rating 🍿 4 
-                <br />
-                 Defensive Big Plays 🚧 16 
-                <br />
-                 Total Rating 🧮 131 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
@@ -1058,17 +3200,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 77 
-                <br />
-                 Scenario Rating 🍿 6 
-                <br />
-                 Defensive Big Plays 🚧 14 
-                <br />
-                 Total Rating 🧮 129 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
@@ -1123,17 +3418,170 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
               class="w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative"
             >
               <p>
-                Offensive Rating 🎯 74 
-                <br />
-                 Scenario Rating 🍿 10 
-                <br />
-                 Defensive Big Plays 🚧 2 
-                <br />
-                 Total Rating 🧮 122 
-                <br />
-                 Rating v3 📊 — 
-                <br />
-                 Rating v4 🧪 —
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Rating v4 🧪
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Rating v4 🧪"
+                    aria-valuemax="100"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Scenario 🍿
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Scenario 🍿"
+                    aria-valuemax="50"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Tension ⚡
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Tension ⚡"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Highlights 🎞
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Highlights 🎞"
+                    aria-valuemax="20"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
+                 
+                <div
+                  class="py-0.5"
+                >
+                  <div
+                    class="flex items-baseline justify-between gap-2"
+                  >
+                    <span>
+                      Offense 🎯
+                    </span>
+                     
+                    <span
+                      class="text-xs text-gray-500"
+                    >
+                      —
+                    </span>
+                  </div>
+                   
+                  <div
+                    aria-label="Offense 🎯"
+                    aria-valuemax="10"
+                    aria-valuemin="0"
+                    aria-valuenow="0"
+                    class="h-2.5 w-full overflow-hidden rounded-full bg-gray-200"
+                    role="progressbar"
+                  >
+                    <div
+                      class="h-full rounded-full bg-amber-500"
+                      style="width: 0%;"
+                    />
+                  </div>
+                </div>
+                <!---->
               </p>
                
               <div
