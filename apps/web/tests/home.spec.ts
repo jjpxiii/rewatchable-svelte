@@ -1,9 +1,12 @@
 import { expect, test } from '@playwright/test';
 import { fakeGameStats } from '../src/src/lib/fake-game-stats';
 
-const getTopGameName = (
-	key: 'totalRating' | 'offensiveRating' | 'defensiveBigPlays' | 'scenarioRating'
-) => [...fakeGameStats].sort((a, b) => b[key] - a[key])[0].fullName;
+const getTopGameNameV4 = (key: 'rating' | 'drama' | 'tension' | 'highlights' | 'offense') =>
+	[...fakeGameStats].sort((a, b) => {
+		const va = key === 'rating' ? a.ratingsV4.rating : a.ratingsV4.components[key];
+		const vb = key === 'rating' ? b.ratingsV4.rating : b.ratingsV4.components[key];
+		return vb - va;
+	})[0].fullName;
 
 const expectFirstCardToBe = async (page: import('@playwright/test').Page, expectedName: string) => {
 	await expect(page.getByTestId('game-card-name').first()).toContainText(expectedName);
@@ -13,14 +16,14 @@ test('home page renders game cards', async ({ page }) => {
 	await page.goto('/');
 
 	await expect(page).toHaveTitle('Rewatchable games');
-	await expect(page.getByText('Sorted by total rating ⬇')).toBeVisible();
+	await expect(page.getByText('Sorted by v4 rating ⬇')).toBeVisible();
 	await expect(page.getByTestId('game-card')).toHaveCount(fakeGameStats.length);
 });
 
 test('sorting buttons update the order', async ({ page }) => {
 	await page.goto('/');
 
-	await expectFirstCardToBe(page, getTopGameName('totalRating'));
+	await expectFirstCardToBe(page, getTopGameNameV4('rating'));
 
 	// Clicks can land before hydration attaches handlers; retry until order changes.
 	const clickSortAndExpectFirst = async (buttonTestId: string, expectedName: string) => {
@@ -36,9 +39,10 @@ test('sorting buttons update the order', async ({ page }) => {
 			.toContain(expectedName);
 	};
 
-	await clickSortAndExpectFirst('sort-offensive', getTopGameName('offensiveRating'));
-	await clickSortAndExpectFirst('sort-scenario', getTopGameName('scenarioRating'));
-	await clickSortAndExpectFirst('sort-defensive', getTopGameName('defensiveBigPlays'));
+	await clickSortAndExpectFirst('sort-scenario', getTopGameNameV4('drama'));
+	await clickSortAndExpectFirst('sort-tension', getTopGameNameV4('tension'));
+	await clickSortAndExpectFirst('sort-highlights', getTopGameNameV4('highlights'));
+	await clickSortAndExpectFirst('sort-offense', getTopGameNameV4('offense'));
 });
 
 test('responsive layout displays cards', async ({ page }) => {

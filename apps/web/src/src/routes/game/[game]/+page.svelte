@@ -78,11 +78,11 @@ Total Rating {Math.round(
 {/if}
 <br />
 <br />
-<h3>Rating v4 🧪</h3>
+<h3>🧪</h3>
 {#if v4}
 	<div class="flex items-baseline gap-2">
 		<span class="text-5xl font-extrabold">{Math.round(v4.rating)}</span>
-		<span class="text-sm text-gray-500">🧪 Rating v4 (1–100)</span>
+		<span class="text-sm text-gray-500">(1–100)</span>
 	</div>
 	<div class="mt-2 flex max-w-md justify-between">
 		<RatingRing emoji="🍿" label="Scenario" value={v4.components?.drama} max={50} color="#f59e0b" />

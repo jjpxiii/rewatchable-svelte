@@ -39,6 +39,16 @@ const makeGameStats = (index: number, home: string, away: string, week: number):
 		defensiveBigPlays: defensiveRating,
 		scenarioRating,
 		totalRating,
+		ratingsV4: {
+			version: 4,
+			rating: Math.min(100, Math.round(totalRating / 2)),
+			components: {
+				drama: scenarioRating,
+				tension: ((index * 7) % 20) + 1,
+				highlights: Math.min(20, defensiveRating),
+				offense: Math.min(10, offensiveRating / 10)
+			}
+		},
 		scenario: {
 			fourthQuarterLeadershipChange: 0,
 			leadershipChange: 0,

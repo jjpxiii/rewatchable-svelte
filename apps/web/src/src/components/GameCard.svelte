@@ -33,7 +33,7 @@
 				<span class="text-4xl font-extrabold {v4TierClass}">
 					{v4Rating === undefined ? '—' : Math.round(v4Rating)}
 				</span>
-				<span class="text-sm font-medium text-gray-500">🧪 Rating v4</span>
+				<span class="text-sm font-medium text-gray-500">🧪</span>
 			</div>
 			<div class="flex justify-between px-2 pb-2 pt-1">
 				<RatingRing

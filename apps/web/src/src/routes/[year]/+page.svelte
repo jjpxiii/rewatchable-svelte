@@ -7,7 +7,7 @@
 		data: { gameStats: GameStats[]; lastWeek: number; year: number; years: number[] };
 	}
 
-	let sortOrder = $state('offensive');
+	let sortOrder = $state('v4');
 	// let selectedYear = $state(5);
 	let selectedWeek = $state(0);
 
@@ -17,16 +17,13 @@
 		selectedWeek > 0 ? data.gameStats.filter((game) => game.week === selectedWeek) : data.gameStats
 	);
 
+	const v4SortValue = (game: GameStats): number =>
+		sortOrder === 'v4'
+			? (game.ratingsV4?.rating ?? -1)
+			: (game.ratingsV4?.components?.[sortOrder] ?? -1);
+
 	const gameStatsSorted = $derived.by(() =>
-		[...gameStatsFiltered].sort((a, b) =>
-			sortOrder === 'offensive'
-				? b.offensiveRating - a.offensiveRating
-				: sortOrder === 'defensive'
-					? b.defensiveBigPlays - a.defensiveBigPlays
-					: sortOrder === 'scenario'
-						? b.scenarioRating - a.scenarioRating
-						: b.totalRating - a.totalRating
-		)
+		[...gameStatsFiltered].sort((a, b) => v4SortValue(b) - v4SortValue(a))
 	);
 
 	const statistics = $derived.by(() => {
@@ -131,36 +128,49 @@
 				Sorted by {sortOrder} rating ⬇
 			</p>
 			<button
-				class="px-2 py-1 border(gray-100 2) hover:bg-gray-200 {sortOrder === 'total'
+				class="px-2 py-1 border(gray-100 2) hover:bg-gray-200 {sortOrder === 'v4'
 					? 'bg-orange-400 text-white'
 					: ''}"
-				onclick={() => (sortOrder = 'total')}
+				data-testid="sort-v4"
+				onclick={() => (sortOrder = 'v4')}
 			>
-				Total rating ⬇
-			</button>
-			<button
-				class="px-2 py-1 border(gray-100 2) hover:bg-gray-200 {sortOrder === 'offensive'
-					? 'bg-orange-400 text-white'
-					: ''}"
-				onclick={() => (sortOrder = 'offensive')}
-			>
-				Offensive rating ⬇
+				Rating v4 🧪 ⬇
 			</button>
 			<button
 				class="px-2 py-1 border(gray-100 2) hover:bg-gray-200 {sortOrder === 'scenario'
 					? 'bg-orange-400 text-white'
 					: ''}"
+				data-testid="sort-scenario"
 				onclick={() => (sortOrder = 'scenario')}
 			>
-				Scenario rating ⬇
+				Scenario 🍿 ⬇
 			</button>
 			<button
-				class="px-2 py-1 border(gray-100 2) hover:bg-gray-200 {sortOrder === 'defensive'
+				class="px-2 py-1 border(gray-100 2) hover:bg-gray-200 {sortOrder === 'tension'
 					? 'bg-orange-400 text-white'
 					: ''}"
-				onclick={() => (sortOrder = 'defensive')}
+				data-testid="sort-tension"
+				onclick={() => (sortOrder = 'tension')}
 			>
-				Defensive rating ⬇
+				Tension ⚡ ⬇
+			</button>
+			<button
+				class="px-2 py-1 border(gray-100 2) hover:bg-gray-200 {sortOrder === 'highlights'
+					? 'bg-orange-400 text-white'
+					: ''}"
+				data-testid="sort-highlights"
+				onclick={() => (sortOrder = 'highlights')}
+			>
+				Highlights 🎞 ⬇
+			</button>
+			<button
+				class="px-2 py-1 border(gray-100 2) hover:bg-gray-200 {sortOrder === 'offense'
+					? 'bg-orange-400 text-white'
+					: ''}"
+				data-testid="sort-offense"
+				onclick={() => (sortOrder = 'offense')}
+			>
+				Offense 🎯 ⬇
 			</button>
 		</div>
 		<br />
