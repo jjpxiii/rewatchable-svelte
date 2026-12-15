@@ -20,6 +20,7 @@ export interface RatingV4 {
     qbDuel: number;
     scoring: number;
     yardsPerPlay: number;
+    offenseQualityGate: number;
   };
 }
 
@@ -243,8 +244,15 @@ export function computeRatingV4(
   const yardsPerPlay = scale(finiteOrZero(offense?.totalYardsPerAttempt), 4.5, 7, 4);
   const offenseScore = scoring + yardsPerPlay;
 
+  // A close game with no quality offense is not a great rewatch: scale
+  // drama/tension (and partially highlights) by offensive quality, derived
+  // from scoring/YPP plus the QB duel. Gate ranges 0.45 (no offense) to 1.
+  const offenseQuality = clamp((offenseScore + qbDuel) / 16, 0, 1);
+  const offenseQualityGate = 0.45 + 0.55 * offenseQuality;
+  const gatedHighlights = highlights * (0.7 + 0.3 * offenseQuality);
+
   let rating = clamp(
-    Math.round(drama + tension + highlights + offenseScore),
+    Math.round((drama + tension) * offenseQualityGate + gatedHighlights + offenseScore),
     1,
     100,
   );
@@ -281,6 +289,7 @@ export function computeRatingV4(
       qbDuel,
       scoring,
       yardsPerPlay,
+      offenseQualityGate,
     },
   };
 }

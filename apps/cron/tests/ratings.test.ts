@@ -74,13 +74,21 @@ test("normalize V1 and V2 totals to the 1–100 scale", () => {
   assert(normalizeTotalRating(20) > normalizeTotalRating(10));
 });
 
-const v4Stats = (overrides: { margin?: number; homeQBR?: number; awayQBR?: number } = {}) =>
+const v4Stats = (
+  overrides: {
+    margin?: number;
+    homeQBR?: number;
+    awayQBR?: number;
+    totalPoints?: number;
+    totalYardsPerAttempt?: number;
+  } = {},
+) =>
   ({
     offense: {
-      totalPoints: 52,
-      totalYardsPerAttempt: 6.2,
-      homeQBR: overrides.homeQBR ?? 105,
-      awayQBR: overrides.awayQBR ?? 98,
+      totalPoints: overrides.totalPoints ?? 65,
+      totalYardsPerAttempt: overrides.totalYardsPerAttempt ?? 7,
+      homeQBR: overrides.homeQBR ?? 120,
+      awayQBR: overrides.awayQBR ?? 115,
     },
     defense: {},
     scenario: { marginOfVictory: overrides.margin ?? 3 },
@@ -148,4 +156,35 @@ test("v4 caps early blowouts at 40 despite explosive offense", () => {
   assert(result.rating <= 40, `expected <= 40, got ${result.rating}`);
   // Only the first play was competitive (WP 0.85); later explosives excluded.
   assert.equal(result.components.competitiveExplosivePlays, 1);
+});
+
+test("v4 rates a close game with no quality offense low", () => {
+  // Close throughout (WP always 0.4-0.6, one-score game) but 19 total
+  // points, 4.3 yards/play, passer ratings 38/62: no watchable offense.
+  const plays = [
+    play(1, 1, "12:00", 0, 3),
+    play(2, 2, "6:00", 3, 3),
+    play(3, 3, "9:00", 3, 10),
+    play(4, 4, "4:00", 10, 10),
+    play(5, 4, "1:30", 10, 11),
+  ];
+  const probabilities = [
+    { homeWinPercentage: 0.45, playId: "1" },
+    { homeWinPercentage: 0.5, playId: "2" },
+    { homeWinPercentage: 0.4, playId: "3" },
+    { homeWinPercentage: 0.55, playId: "4" },
+    { homeWinPercentage: 0.42, playId: "5" },
+    // Filler points simulate a full-length game (~180 WP entries in real data).
+    ...Array.from({ length: 140 }, (_, i) => ({
+      homeWinPercentage: i % 2 ? 0.48 : 0.56,
+      playId: `f${i}`,
+    })),
+  ];
+  const result = computeRatingV4(
+    v4Stats({ margin: 1, totalPoints: 19, totalYardsPerAttempt: 4.3, homeQBR: 38, awayQBR: 62 }),
+    probabilities,
+    plays,
+  );
+  assert.equal(result.components.offense, 0);
+  assert(result.rating <= 40, `expected <= 40, got ${result.rating}`);
 });
