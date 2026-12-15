@@ -77,7 +77,7 @@ Total Rating {Math.round(
 {/if}
 <br />
 <br />
-<h3>Rating v4</h3>
+<h3>Rating v4 🧪</h3>
 {#if v4}
 	Rating (v4, 1–100): {Math.round(v4.rating)}
 	<br />
