@@ -322,11 +322,11 @@
 				Rating v4 🧪 ⬇
 			</button>
 			<button
-				class="px-2 py-1 border(gray-100 2) hover:bg-gray-200 {sortOrder === 'scenario'
+				class="px-2 py-1 border(gray-100 2) hover:bg-gray-200 {sortOrder === 'drama'
 					? 'bg-orange-400 text-white'
 					: ''}"
 				data-testid="sort-scenario"
-				onclick={() => (sortOrder = 'scenario')}
+				onclick={() => (sortOrder = 'drama')}
 			>
 				Scenario 🍿 ⬇
 			</button>
