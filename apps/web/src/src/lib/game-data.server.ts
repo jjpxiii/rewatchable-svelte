@@ -32,7 +32,13 @@ export function getAllGames(): GameStats[] {
 		return cachedGames;
 	}
 
-	if (!useFake && process.env.REQUIRE_D1_SNAPSHOT === '1') {
+	// Production builds must never silently fall back to fake sample data:
+	// any builder without the snapshot (e.g. a parallel git-triggered build)
+	// should fail instead of deploying wrong content over the real site.
+	if (
+		!useFake &&
+		(process.env.REQUIRE_D1_SNAPSHOT === '1' || process.env.NODE_ENV === 'production')
+	) {
 		throw new Error('The D1 game snapshot is missing; run the snapshot script before building.');
 	}
 	cachedGames = getFakeGameStats().map(normalizeGame);
