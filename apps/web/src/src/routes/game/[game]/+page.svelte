@@ -4,7 +4,8 @@
 
 	const { data }: PageProps = $props();
 	const v3 = $derived(data.gameStats.ratingsV3);
-	const fmt = (value: number | undefined) => (typeof value === 'number' ? value.toFixed(1) : '—');
+	const fmt = (value: number | undefined) =>
+		typeof value === 'number' ? String(Math.round(value)) : '—';
 </script>
 
 <h1 class="text-lg text-gray-800 font-medium relative">
@@ -32,16 +33,16 @@ Explosive Play rate
 Big Play rate
 {((data.gameStats.offense.offensiveBigPlays / data.gameStats.offense.totalPlays) * 100).toFixed(2)}
 <br />
-Offensive Rating {computeOffensiveRating(data.gameStats)}
+Offensive Rating {Math.round(computeOffensiveRating(data.gameStats))}
 <br />
 <br />
 <h3>Defense</h3>
-Defensive Big Plays {computeDefensiveBigPlays(data.gameStats)}
+Defensive Big Plays {Math.round(computeDefensiveBigPlays(data.gameStats))}
 <br />
 <br />
 <h3>Scenario</h3>
-Home QB Rating {(data.gameStats?.offense?.homeQBR).toFixed(2)}
-<br /> Away QB Rating {(data.gameStats?.offense?.awayQBR).toFixed(2)}
+Home QB Rating {Math.round(data.gameStats?.offense?.homeQBR ?? 0)}
+<br /> Away QB Rating {Math.round(data.gameStats?.offense?.awayQBR ?? 0)}
 <br />
 margin of victory {data.gameStats.scenario.marginOfVictory}
 <br />
@@ -49,16 +50,18 @@ leadershipChange {data.gameStats.scenario.leadershipChange}
 <br />
 4th quarter {data.gameStats.scenario.fourthQuarterLeadershipChange}
 <br />
-Scenario Rating {data.gameStats.scenario.scenarioRating}
+Scenario Rating {Math.round(data.gameStats.scenario.scenarioRating)}
 <br />
-Total Rating {computeOffensiveRating(data.gameStats) * 1.5 +
-	computeDefensiveBigPlays(data.gameStats) * 0.5 +
-	data.gameStats.scenario.scenarioRating}
+Total Rating {Math.round(
+	computeOffensiveRating(data.gameStats) * 1.5 +
+		computeDefensiveBigPlays(data.gameStats) * 0.5 +
+		data.gameStats.scenario.scenarioRating
+)}
 <br />
 <br />
 <h3>Rating v3</h3>
 {#if v3}
-	Rating (v3, 1–100): {v3.rating}
+	Rating (v3, 1–100): {Math.round(v3.rating)}
 	<br />
 	Offense (max 35): {fmt(v3.components?.offense)}
 	<br />

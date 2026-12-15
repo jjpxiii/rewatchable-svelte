@@ -64,10 +64,22 @@
 			scenarioRatings.reduce((acc, rating) => acc + rating, 0) / scenarioRatings.length;
 
 		return {
-			total: { min: totalMin, max: totalMax, mean: totalMean },
-			offensive: { min: offensiveMin, max: offensiveMax, mean: offensiveMean },
-			defensive: { min: defensiveMin, max: defensiveMax, mean: defensiveMean },
-			scenario: { min: scenarioMin, max: scenarioMax, mean: scenarioMean }
+			total: { min: Math.round(totalMin), max: Math.round(totalMax), mean: Math.round(totalMean) },
+			offensive: {
+				min: Math.round(offensiveMin),
+				max: Math.round(offensiveMax),
+				mean: Math.round(offensiveMean)
+			},
+			defensive: {
+				min: Math.round(defensiveMin),
+				max: Math.round(defensiveMax),
+				mean: Math.round(defensiveMean)
+			},
+			scenario: {
+				min: Math.round(scenarioMin),
+				max: Math.round(scenarioMax),
+				mean: Math.round(scenarioMean)
+			}
 		};
 	});
 
@@ -155,7 +167,7 @@
 		}
 	};
 
-	const fmtStat = (value: number) => (Number.isFinite(value) ? value.toFixed(2) : '—');
+	const fmtStat = (value: number) => (Number.isFinite(value) ? String(Math.round(value)) : '—');
 
 	const sortedTeamStats = $derived.by(() => {
 		const dir = teamSortDir === 'asc' ? 1 : -1;
@@ -279,22 +291,12 @@
 			<p class="grow font-bold text-xl">Statistics</p>
 			<p>Criteria : min / max / mean</p>
 			<p>
-				Total : {statistics.total.min.toFixed(2)} / {statistics.total.max.toFixed(2)} / {statistics.total.mean.toFixed(
-					2
-				)}
+				Total : {statistics.total.min} / {statistics.total.max} / {statistics.total.mean}
 			</p>
+			<p>Offense: {statistics.offensive.min} / {statistics.offensive.max} / {statistics.offensive.mean}</p>
+			<p>Defense: {statistics.defensive.min} / {statistics.defensive.max} / {statistics.defensive.mean}</p>
 			<p>
-				Offense: {statistics.offensive.min.toFixed(2)} / {statistics.offensive.max.toFixed(2)} /
-				{statistics.offensive.mean.toFixed(2)}
-			</p>
-			<p>
-				Defense: {statistics.defensive.min.toFixed(2)} / {statistics.defensive.max.toFixed(2)} /
-				{statistics.defensive.mean.toFixed(2)}
-			</p>
-			<p>
-				Scenario: {statistics.scenario.min.toFixed(2)} / {statistics.scenario.max.toFixed(2)} / {statistics.scenario.mean.toFixed(
-					2
-				)}
+				Scenario: {statistics.scenario.min} / {statistics.scenario.max} / {statistics.scenario.mean}
 			</p>
 		</div>
 		<br />

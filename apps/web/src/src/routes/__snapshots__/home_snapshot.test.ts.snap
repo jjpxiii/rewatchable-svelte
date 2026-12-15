@@ -66,21 +66,19 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
         </p>
          
         <p>
-          Total : 122.00 / 178.00 / 147.94
+          Total : 122 / 178 / 148
         </p>
          
         <p>
-          Offense: 72.00 / 95.00 /
-				83.13
+          Offense: 72 / 95 / 83
         </p>
          
         <p>
-          Defense: 1.00 / 16.00 /
-				8.50
+          Defense: 1 / 16 / 9
         </p>
          
         <p>
-          Scenario: 4.00 / 34.00 / 19.00
+          Scenario: 4 / 34 / 19
         </p>
       </div>
        
@@ -210,7 +208,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <br />
                  Defensive Big Plays 🚧 11 
                 <br />
-                 Total Rating 🧮 171.5 
+                 Total Rating 🧮 172 
                 <br />
                  Rating v3 📊 —
               </p>
@@ -273,7 +271,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <br />
                  Defensive Big Plays 🚧 6 
                 <br />
-                 Total Rating 🧮 167.5 
+                 Total Rating 🧮 168 
                 <br />
                  Rating v3 📊 —
               </p>
@@ -399,7 +397,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <br />
                  Defensive Big Plays 🚧 12 
                 <br />
-                 Total Rating 🧮 157.5 
+                 Total Rating 🧮 158 
                 <br />
                  Rating v3 📊 —
               </p>
@@ -777,7 +775,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <br />
                  Defensive Big Plays 🚧 3 
                 <br />
-                 Total Rating 🧮 139.5 
+                 Total Rating 🧮 140 
                 <br />
                  Rating v3 📊 —
               </p>
@@ -840,7 +838,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <br />
                  Defensive Big Plays 🚧 7 
                 <br />
-                 Total Rating 🧮 132.5 
+                 Total Rating 🧮 133 
                 <br />
                  Rating v3 📊 —
               </p>
@@ -903,7 +901,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <br />
                  Defensive Big Plays 🚧 9 
                 <br />
-                 Total Rating 🧮 130.5 
+                 Total Rating 🧮 131 
                 <br />
                  Rating v3 📊 —
               </p>
@@ -966,7 +964,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <br />
                  Defensive Big Plays 🚧 16 
                 <br />
-                 Total Rating 🧮 130.5 
+                 Total Rating 🧮 131 
                 <br />
                  Rating v3 📊 —
               </p>
@@ -1029,7 +1027,7 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <br />
                  Defensive Big Plays 🚧 14 
                 <br />
-                 Total Rating 🧮 128.5 
+                 Total Rating 🧮 129 
                 <br />
                  Rating v3 📊 —
               </p>
@@ -1343,62 +1341,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  178.00
+                  178
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  178.00
+                  178
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  178.00
+                  178
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  91.00
+                  91
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  91.00
+                  91
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  91.00
+                  91
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  15.00
+                  15
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  15.00
+                  15
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  15.00
+                  15
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  34.00
+                  34
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  34.00
+                  34
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  34.00
+                  34
                 </td>
               </tr>
               <tr
@@ -1413,62 +1411,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  178.00
+                  178
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  178.00
+                  178
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  178.00
+                  178
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  91.00
+                  91
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  91.00
+                  91
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  91.00
+                  91
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  15.00
+                  15
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  15.00
+                  15
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  15.00
+                  15
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  34.00
+                  34
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  34.00
+                  34
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  34.00
+                  34
                 </td>
               </tr>
               <tr
@@ -1483,62 +1481,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  171.50
+                  172
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  171.50
+                  172
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  171.50
+                  172
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  92.00
+                  92
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  92.00
+                  92
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  92.00
+                  92
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  11.00
+                  11
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  11.00
+                  11
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  11.00
+                  11
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  28.00
+                  28
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  28.00
+                  28
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  28.00
+                  28
                 </td>
               </tr>
               <tr
@@ -1553,62 +1551,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  171.50
+                  172
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  171.50
+                  172
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  171.50
+                  172
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  92.00
+                  92
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  92.00
+                  92
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  92.00
+                  92
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  11.00
+                  11
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  11.00
+                  11
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  11.00
+                  11
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  28.00
+                  28
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  28.00
+                  28
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  28.00
+                  28
                 </td>
               </tr>
               <tr
@@ -1623,62 +1621,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  167.50
+                  168
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  167.50
+                  168
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  167.50
+                  168
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  95.00
+                  95
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  95.00
+                  95
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  95.00
+                  95
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  6.00
+                  6
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  6.00
+                  6
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  6.00
+                  6
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  22.00
+                  22
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  22.00
+                  22
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  22.00
+                  22
                 </td>
               </tr>
               <tr
@@ -1693,62 +1691,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  167.50
+                  168
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  167.50
+                  168
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  167.50
+                  168
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  95.00
+                  95
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  95.00
+                  95
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  95.00
+                  95
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  6.00
+                  6
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  6.00
+                  6
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  6.00
+                  6
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  22.00
+                  22
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  22.00
+                  22
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  22.00
+                  22
                 </td>
               </tr>
               <tr
@@ -1763,62 +1761,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  163.00
+                  163
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  163.00
+                  163
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  163.00
+                  163
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  83.00
+                  83
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  83.00
+                  83
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  83.00
+                  83
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  13.00
+                  13
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  13.00
+                  13
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  13.00
+                  13
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  32.00
+                  32
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  32.00
+                  32
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  32.00
+                  32
                 </td>
               </tr>
               <tr
@@ -1833,62 +1831,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  163.00
+                  163
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  163.00
+                  163
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  163.00
+                  163
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  83.00
+                  83
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  83.00
+                  83
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  83.00
+                  83
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  13.00
+                  13
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  13.00
+                  13
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  13.00
+                  13
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  32.00
+                  32
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  32.00
+                  32
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  32.00
+                  32
                 </td>
               </tr>
               <tr
@@ -1903,62 +1901,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  157.50
+                  158
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  157.50
+                  158
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  157.50
+                  158
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  81.00
+                  81
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  81.00
+                  81
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  81.00
+                  81
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  12.00
+                  12
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  12.00
+                  12
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  12.00
+                  12
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  30.00
+                  30
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  30.00
+                  30
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  30.00
+                  30
                 </td>
               </tr>
               <tr
@@ -1973,62 +1971,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  157.50
+                  158
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  157.50
+                  158
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  157.50
+                  158
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  81.00
+                  81
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  81.00
+                  81
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  81.00
+                  81
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  12.00
+                  12
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  12.00
+                  12
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  12.00
+                  12
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  30.00
+                  30
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  30.00
+                  30
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  30.00
+                  30
                 </td>
               </tr>
               <tr
@@ -2043,62 +2041,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  156.00
+                  156
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  156.00
+                  156
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  156.00
+                  156
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  85.00
+                  85
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  85.00
+                  85
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  85.00
+                  85
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  5.00
+                  5
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  5.00
+                  5
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  5.00
+                  5
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  26.00
+                  26
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  26.00
+                  26
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  26.00
+                  26
                 </td>
               </tr>
               <tr
@@ -2113,62 +2111,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  156.00
+                  156
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  156.00
+                  156
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  156.00
+                  156
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  85.00
+                  85
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  85.00
+                  85
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  85.00
+                  85
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  5.00
+                  5
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  5.00
+                  5
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  5.00
+                  5
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  26.00
+                  26
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  26.00
+                  26
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  26.00
+                  26
                 </td>
               </tr>
               <tr
@@ -2183,62 +2181,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  154.00
+                  154
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  154.00
+                  154
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  154.00
+                  154
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  88.00
+                  88
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  88.00
+                  88
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  88.00
+                  88
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  4.00
+                  4
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  4.00
+                  4
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  4.00
+                  4
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  20.00
+                  20
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  20.00
+                  20
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  20.00
+                  20
                 </td>
               </tr>
               <tr
@@ -2253,62 +2251,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  154.00
+                  154
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  154.00
+                  154
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  154.00
+                  154
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  88.00
+                  88
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  88.00
+                  88
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  88.00
+                  88
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  4.00
+                  4
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  4.00
+                  4
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  4.00
+                  4
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  20.00
+                  20
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  20.00
+                  20
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  20.00
+                  20
                 </td>
               </tr>
               <tr
@@ -2323,62 +2321,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  153.00
+                  153
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  153.00
+                  153
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  153.00
+                  153
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  90.00
+                  90
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  90.00
+                  90
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  90.00
+                  90
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  8.00
+                  8
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  8.00
+                  8
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  8.00
+                  8
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  14.00
+                  14
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  14.00
+                  14
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  14.00
+                  14
                 </td>
               </tr>
               <tr
@@ -2393,62 +2391,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  153.00
+                  153
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  153.00
+                  153
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  153.00
+                  153
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  90.00
+                  90
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  90.00
+                  90
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  90.00
+                  90
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  8.00
+                  8
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  8.00
+                  8
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  8.00
+                  8
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  14.00
+                  14
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  14.00
+                  14
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  14.00
+                  14
                 </td>
               </tr>
               <tr
@@ -2463,62 +2461,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  142.00
+                  142
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  142.00
+                  142
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  142.00
+                  142
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  89.00
+                  89
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  89.00
+                  89
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  89.00
+                  89
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  1.00
+                  1
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  1.00
+                  1
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  1.00
+                  1
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  8.00
+                  8
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  8.00
+                  8
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  8.00
+                  8
                 </td>
               </tr>
               <tr
@@ -2533,62 +2531,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  142.00
+                  142
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  142.00
+                  142
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  142.00
+                  142
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  89.00
+                  89
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  89.00
+                  89
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  89.00
+                  89
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  1.00
+                  1
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  1.00
+                  1
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  1.00
+                  1
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  8.00
+                  8
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  8.00
+                  8
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  8.00
+                  8
                 </td>
               </tr>
               <tr
@@ -2603,62 +2601,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  141.00
+                  141
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  141.00
+                  141
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  141.00
+                  141
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  80.00
+                  80
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  80.00
+                  80
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  80.00
+                  80
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  10.00
+                  10
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  10.00
+                  10
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  10.00
+                  10
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  16.00
+                  16
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  16.00
+                  16
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  16.00
+                  16
                 </td>
               </tr>
               <tr
@@ -2673,62 +2671,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  141.00
+                  141
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  141.00
+                  141
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  141.00
+                  141
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  80.00
+                  80
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  80.00
+                  80
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  80.00
+                  80
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  10.00
+                  10
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  10.00
+                  10
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  10.00
+                  10
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  16.00
+                  16
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  16.00
+                  16
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  16.00
+                  16
                 </td>
               </tr>
               <tr
@@ -2743,62 +2741,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  139.50
+                  140
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  139.50
+                  140
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  139.50
+                  140
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  76.00
+                  76
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  76.00
+                  76
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  76.00
+                  76
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  3.00
+                  3
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  3.00
+                  3
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  3.00
+                  3
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  24.00
+                  24
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  24.00
+                  24
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  24.00
+                  24
                 </td>
               </tr>
               <tr
@@ -2813,62 +2811,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  139.50
+                  140
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  139.50
+                  140
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  139.50
+                  140
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  76.00
+                  76
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  76.00
+                  76
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  76.00
+                  76
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  3.00
+                  3
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  3.00
+                  3
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  3.00
+                  3
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  24.00
+                  24
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  24.00
+                  24
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  24.00
+                  24
                 </td>
               </tr>
               <tr
@@ -2883,62 +2881,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  132.50
+                  133
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  132.50
+                  133
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  132.50
+                  133
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  78.00
+                  78
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  78.00
+                  78
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  78.00
+                  78
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  7.00
+                  7
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  7.00
+                  7
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  7.00
+                  7
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  12.00
+                  12
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  12.00
+                  12
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  12.00
+                  12
                 </td>
               </tr>
               <tr
@@ -2953,62 +2951,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  132.50
+                  133
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  132.50
+                  133
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  132.50
+                  133
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  78.00
+                  78
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  78.00
+                  78
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  78.00
+                  78
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  7.00
+                  7
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  7.00
+                  7
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  7.00
+                  7
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  12.00
+                  12
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  12.00
+                  12
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  12.00
+                  12
                 </td>
               </tr>
               <tr
@@ -3023,62 +3021,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  130.50
+                  131
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  130.50
+                  131
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  130.50
+                  131
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  72.00
+                  72
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  72.00
+                  72
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  72.00
+                  72
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  9.00
+                  9
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  9.00
+                  9
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  9.00
+                  9
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  18.00
+                  18
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  18.00
+                  18
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  18.00
+                  18
                 </td>
               </tr>
               <tr
@@ -3093,62 +3091,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  130.50
+                  131
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  130.50
+                  131
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  130.50
+                  131
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  72.00
+                  72
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  72.00
+                  72
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  72.00
+                  72
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  9.00
+                  9
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  9.00
+                  9
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  9.00
+                  9
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  18.00
+                  18
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  18.00
+                  18
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  18.00
+                  18
                 </td>
               </tr>
               <tr
@@ -3163,62 +3161,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  130.50
+                  131
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  130.50
+                  131
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  130.50
+                  131
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  79.00
+                  79
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  79.00
+                  79
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  79.00
+                  79
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  16.00
+                  16
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  16.00
+                  16
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  16.00
+                  16
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  4.00
+                  4
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  4.00
+                  4
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  4.00
+                  4
                 </td>
               </tr>
               <tr
@@ -3233,62 +3231,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  130.50
+                  131
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  130.50
+                  131
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  130.50
+                  131
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  79.00
+                  79
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  79.00
+                  79
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  79.00
+                  79
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  16.00
+                  16
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  16.00
+                  16
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  16.00
+                  16
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  4.00
+                  4
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  4.00
+                  4
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  4.00
+                  4
                 </td>
               </tr>
               <tr
@@ -3303,62 +3301,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  128.50
+                  129
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  128.50
+                  129
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  128.50
+                  129
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  77.00
+                  77
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  77.00
+                  77
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  77.00
+                  77
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  14.00
+                  14
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  14.00
+                  14
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  14.00
+                  14
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  6.00
+                  6
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  6.00
+                  6
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  6.00
+                  6
                 </td>
               </tr>
               <tr
@@ -3373,62 +3371,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  128.50
+                  129
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  128.50
+                  129
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  128.50
+                  129
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  77.00
+                  77
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  77.00
+                  77
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  77.00
+                  77
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  14.00
+                  14
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  14.00
+                  14
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  14.00
+                  14
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  6.00
+                  6
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  6.00
+                  6
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  6.00
+                  6
                 </td>
               </tr>
               <tr
@@ -3443,62 +3441,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  122.00
+                  122
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  122.00
+                  122
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  122.00
+                  122
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  74.00
+                  74
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  74.00
+                  74
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  74.00
+                  74
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  2.00
+                  2
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  2.00
+                  2
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  2.00
+                  2
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  10.00
+                  10
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  10.00
+                  10
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  10.00
+                  10
                 </td>
               </tr>
               <tr
@@ -3513,62 +3511,62 @@ exports[`Home Page Snapshot > matches the snapshot 1`] = `
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  122.00
+                  122
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  122.00
+                  122
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  122.00
+                  122
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  74.00
+                  74
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  74.00
+                  74
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  74.00
+                  74
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  2.00
+                  2
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  2.00
+                  2
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  2.00
+                  2
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  10.00
+                  10
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  10.00
+                  10
                 </td>
                 <td
                   class="px-2 py-1 text-center"
                 >
-                  10.00
+                  10
                 </td>
               </tr>
               

@@ -15,14 +15,14 @@
 			class={`w-full bg-white rounded-xl border-2 border-gray-200 transition-all duration-500 relative`}
 		>
 			<p>
-				Offensive Rating 🎯 {gameStats.offensiveRating} <br />
-				Scenario Rating 🍿 {gameStats.scenarioRating}
+				Offensive Rating 🎯 {Math.round(gameStats.offensiveRating)} <br />
+				Scenario Rating 🍿 {Math.round(gameStats.scenarioRating)}
 				<br />
-				Defensive Big Plays 🚧 {gameStats.defensiveBigPlays}
+				Defensive Big Plays 🚧 {Math.round(gameStats.defensiveBigPlays)}
 				<br />
-				Total Rating 🧮 {gameStats.totalRating}
+				Total Rating 🧮 {Math.round(gameStats.totalRating)}
 				<br />
-				Rating v3 📊 {gameStats.ratingsV3?.rating ?? '—'}
+				Rating v3 📊 {gameStats.ratingsV3 ? Math.round(gameStats.ratingsV3.rating) : '—'}
 			</p>
 			<div
 				class="pointer-events-none absolute inset-0 flex items-center justify-center rounded-xl bg-[rgba(255,255,255,0.6)] opacity-0 group-hover:opacity-100 transition-all duration-500"
