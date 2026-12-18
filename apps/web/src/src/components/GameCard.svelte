@@ -41,28 +41,28 @@
 				<RatingRing
 					emoji="🍿"
 					label="Scenario"
-					value={pillars?.drama.value ?? gameStats.ratingsV4?.components?.drama}
+					value={pillars?.drama.value}
 					max={pillars?.drama.max ?? 50}
 					color="#f59e0b"
 				/>
 				<RatingRing
 					emoji="⚡"
 					label="Tension"
-					value={pillars?.tension.value ?? gameStats.ratingsV4?.components?.tension}
+					value={pillars?.tension.value}
 					max={pillars?.tension.max ?? 20}
 					color="#06b6d4"
 				/>
 				<RatingRing
 					emoji="🎞"
 					label="Highlights"
-					value={pillars?.highlights.value ?? gameStats.ratingsV4?.components?.highlights}
+					value={pillars?.highlights.value}
 					max={pillars?.highlights.max ?? 20}
 					color="#8b5cf6"
 				/>
 				<RatingRing
 					emoji="🎯"
 					label="Offense"
-					value={pillars?.offense.value ?? gameStats.ratingsV4?.components?.offense}
+					value={pillars?.offense.value}
 					max={pillars?.offense.max ?? 10}
 					color="#22c55e"
 				/>

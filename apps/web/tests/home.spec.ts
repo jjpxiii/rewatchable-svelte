@@ -1,12 +1,8 @@
 import { expect, test } from '@playwright/test';
 import { fakeGameStats } from '../src/src/lib/fake-game-stats';
+import { sortGamesByV4, type GameSort } from '../src/src/lib/v4-pillars';
 
-const getTopGameNameV4 = (key: 'rating' | 'drama' | 'tension' | 'highlights' | 'offense') =>
-	[...fakeGameStats].sort((a, b) => {
-		const va = key === 'rating' ? a.ratingsV4.rating : a.ratingsV4.components[key];
-		const vb = key === 'rating' ? b.ratingsV4.rating : b.ratingsV4.components[key];
-		return vb - va;
-	})[0].fullName;
+const getTopGameNameV4 = (key: GameSort) => sortGamesByV4(fakeGameStats, key)[0].fullName;
 
 const expectFirstCardToBe = async (page: import('@playwright/test').Page, expectedName: string) => {
 	await expect(page.getByTestId('game-card-name').first()).toContainText(expectedName);
@@ -23,7 +19,7 @@ test('home page renders game cards', async ({ page }) => {
 test('sorting buttons update the order', async ({ page }) => {
 	await page.goto('/');
 
-	await expectFirstCardToBe(page, getTopGameNameV4('rating'));
+	await expectFirstCardToBe(page, getTopGameNameV4('v4'));
 
 	// Clicks can land before hydration attaches handlers; retry until the
 	// button shows active (its handler ran) and the top card matches. The
@@ -45,10 +41,7 @@ test('sorting buttons update the order', async ({ page }) => {
 	};
 
 	await clickSortAndExpectFirst('sort-scenario', getTopGameNameV4('drama'));
-	// Drama order differs from overall v4 order below the top card in fake data.
-	const secondByDrama = [...fakeGameStats].sort(
-		(a, b) => b.ratingsV4.components.drama - a.ratingsV4.components.drama
-	)[1].fullName;
+	const secondByDrama = sortGamesByV4(fakeGameStats, 'drama')[1].fullName;
 	await expect(page.getByTestId('game-card-name').nth(1)).toContainText(secondByDrama);
 	await clickSortAndExpectFirst('sort-tension', getTopGameNameV4('tension'));
 	await clickSortAndExpectFirst('sort-highlights', getTopGameNameV4('highlights'));

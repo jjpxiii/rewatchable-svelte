@@ -90,28 +90,28 @@ Total Rating {Math.round(
 		<RatingRing
 			emoji="🍿"
 			label="Scenario"
-			value={v4Pillars?.drama.value ?? v4.components?.drama}
+			value={v4Pillars?.drama.value}
 			max={v4Pillars?.drama.max ?? 50}
 			color="#f59e0b"
 		/>
 		<RatingRing
 			emoji="⚡"
 			label="Tension"
-			value={v4Pillars?.tension.value ?? v4.components?.tension}
+			value={v4Pillars?.tension.value}
 			max={v4Pillars?.tension.max ?? 20}
 			color="#06b6d4"
 		/>
 		<RatingRing
 			emoji="🎞"
 			label="Highlights"
-			value={v4Pillars?.highlights.value ?? v4.components?.highlights}
+			value={v4Pillars?.highlights.value}
 			max={v4Pillars?.highlights.max ?? 20}
 			color="#8b5cf6"
 		/>
 		<RatingRing
 			emoji="🎯"
 			label="Offense"
-			value={v4Pillars?.offense.value ?? v4.components?.offense}
+			value={v4Pillars?.offense.value}
 			max={v4Pillars?.offense.max ?? 10}
 			color="#22c55e"
 		/>

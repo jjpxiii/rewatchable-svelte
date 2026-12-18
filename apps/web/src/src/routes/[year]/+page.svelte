@@ -1,4 +1,6 @@
 <script lang="ts">
+	import { sortGamesByV4, type GameSort } from '#lib/v4-pillars';
+	import { summarizeGameRatings } from '#lib/game-statistics';
 	import { resolve } from '$app/paths';
 	import GameCard from '../../components/GameCard.svelte';
 	import type { GameStats } from '../../../../../shared/types';
@@ -7,7 +9,7 @@
 		data: { gameStats: GameStats[]; lastWeek: number; year: number; years: number[] };
 	}
 
-	let sortOrder = $state('v4');
+	let sortOrder = $state<GameSort>('v4');
 	// let selectedYear = $state(5);
 	let selectedWeek = $state(0);
 
@@ -17,65 +19,8 @@
 		selectedWeek > 0 ? data.gameStats.filter((game) => game.week === selectedWeek) : data.gameStats
 	);
 
-	const v4Primary = (game: GameStats): number =>
-		sortOrder === 'v4'
-			? (game.ratingsV4?.rating ?? -1)
-			: (game.ratingsV4?.components?.[sortOrder] ?? -1);
-	// Tie-break: overall rating for pillar sorts, highlights for the rating sort itself.
-	const v4Secondary = (game: GameStats): number =>
-		sortOrder === 'v4'
-			? (game.ratingsV4?.components?.highlights ?? -1)
-			: (game.ratingsV4?.rating ?? -1);
-
-	const gameStatsSorted = $derived.by(() =>
-		[...gameStatsFiltered].sort(
-			(a, b) => v4Primary(b) - v4Primary(a) || v4Secondary(b) - v4Secondary(a)
-		)
-	);
-
-	const statistics = $derived.by(() => {
-		const totalRatings = gameStatsFiltered.map((game) => game.totalRating);
-		const totalMin = Math.min(...totalRatings);
-		const totalMax = Math.max(...totalRatings);
-		const totalMean = totalRatings.reduce((acc, rating) => acc + rating, 0) / totalRatings.length;
-
-		const offensiveRatings = gameStatsFiltered.map((game) => game.offensiveRating);
-		const offensiveMin = Math.min(...offensiveRatings);
-		const offensiveMax = Math.max(...offensiveRatings);
-		const offensiveMean =
-			offensiveRatings.reduce((acc, rating) => acc + rating, 0) / offensiveRatings.length;
-
-		const defensiveRatings = gameStatsFiltered.map((game) => game.defensiveBigPlays);
-		const defensiveMin = Math.min(...defensiveRatings);
-		const defensiveMax = Math.max(...defensiveRatings);
-		const defensiveMean =
-			defensiveRatings.reduce((acc, rating) => acc + rating, 0) / defensiveRatings.length;
-
-		const scenarioRatings = gameStatsFiltered.map((game) => game.scenarioRating);
-		const scenarioMin = Math.min(...scenarioRatings);
-		const scenarioMax = Math.max(...scenarioRatings);
-		const scenarioMean =
-			scenarioRatings.reduce((acc, rating) => acc + rating, 0) / scenarioRatings.length;
-
-		return {
-			total: { min: Math.round(totalMin), max: Math.round(totalMax), mean: Math.round(totalMean) },
-			offensive: {
-				min: Math.round(offensiveMin),
-				max: Math.round(offensiveMax),
-				mean: Math.round(offensiveMean)
-			},
-			defensive: {
-				min: Math.round(defensiveMin),
-				max: Math.round(defensiveMax),
-				mean: Math.round(defensiveMean)
-			},
-			scenario: {
-				min: Math.round(scenarioMin),
-				max: Math.round(scenarioMax),
-				mean: Math.round(scenarioMean)
-			}
-		};
-	});
+	const gameStatsSorted = $derived(sortGamesByV4(gameStatsFiltered, sortOrder));
+	const statistics = $derived(summarizeGameRatings(gameStatsFiltered));
 </script>
 
 <svelte:head>
@@ -113,21 +58,25 @@
 		</div>
 		<div>
 			<p class="flex-grow-1 font-bold text-xl">Statistics</p>
-			<p>Criteria : min / max / mean</p>
-			<p>
-				Total : {statistics.total.min} / {statistics.total.max} / {statistics.total.mean}
-			</p>
-			<p>
-				Offense: {statistics.offensive.min} / {statistics.offensive.max} / {statistics.offensive
-					.mean}
-			</p>
-			<p>
-				Defense: {statistics.defensive.min} / {statistics.defensive.max} / {statistics.defensive
-					.mean}
-			</p>
-			<p>
-				Scenario: {statistics.scenario.min} / {statistics.scenario.max} / {statistics.scenario.mean}
-			</p>
+			{#if statistics}
+				<p>Criteria : min / max / mean</p>
+				<p>
+					Total : {statistics.total.min} / {statistics.total.max} / {statistics.total.mean}
+				</p>
+				<p>
+					Offense: {statistics.offensive.min} / {statistics.offensive.max} / {statistics.offensive
+						.mean}
+				</p>
+				<p>
+					Defense: {statistics.defensive.min} / {statistics.defensive.max} / {statistics.defensive
+						.mean}
+				</p>
+				<p>
+					Scenario: {statistics.scenario.min} / {statistics.scenario.max} / {statistics.scenario.mean}
+				</p>
+			{:else}
+				<p>No games match these filters.</p>
+			{/if}
 		</div>
 		<br />
 		<div class="flex gap-2 w-full">

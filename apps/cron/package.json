@@ -5,7 +5,7 @@
   "main": "index.ts",
   "scripts": {
     "dev": "wrangler dev",
-    "test": "node --test tests/ratings.test.ts",
+    "test": "node --test tests/*.test.ts",
     "test:bun": "bun test tests/ratings.test.ts",
     "deploy": "wrangler deploy",
     "migrate:remote": "wrangler d1 migrations apply rewatchable-db --remote --force"
