@@ -9,8 +9,11 @@
 
 	const { emoji, label, value, max, color }: Props = $props();
 
-	const pct = $derived(value === undefined ? 0 : Math.min(100, Math.max(0, (value / max) * 100)));
-	const display = $derived(value === undefined ? '—' : String(Math.round(value)));
+	const roundedValue = $derived(value === undefined ? undefined : Math.round(value));
+	const pct = $derived(
+		roundedValue === undefined ? 0 : Math.min(100, Math.max(0, (roundedValue / max) * 100))
+	);
+	const display = $derived(roundedValue === undefined ? '—' : String(roundedValue));
 </script>
 
 <div class="flex w-14 flex-col items-center">

@@ -23,9 +23,8 @@ type V4Components = {
 /**
  * Effective (post-gate) pillar contributions: drama/tension were scaled by
  * offenseQualityGate and highlights by (0.7 + 0.3 * quality) when the overall
- * rating was computed, so displaying these makes the pillars sum to the rating.
- * Ring fill (value/max) still equals the raw pillar proportion because max is
- * scaled by the same factor. Legacy payloads use the raw pillar values.
+ * rating was computed. Fixed maximums make the ring fills comparable across
+ * games. Legacy payloads use the raw pillar values.
  */
 export function effectivePillars(components: V4Components | undefined): V4Pillars | undefined {
 	const gate = components?.offenseQualityGate;
@@ -41,9 +40,9 @@ export function effectivePillars(components: V4Components | undefined): V4Pillar
 	const quality = Math.min(1, Math.max(0, (gate - 0.45) / 0.55));
 	const highlightsMult = 0.7 + 0.3 * quality;
 	return {
-		drama: { value: (components.drama ?? 0) * gate, max: 50 * gate },
-		tension: { value: (components.tension ?? 0) * gate, max: 20 * gate },
-		highlights: { value: (components.highlights ?? 0) * highlightsMult, max: 20 * highlightsMult },
+		drama: { value: (components.drama ?? 0) * gate, max: 50 },
+		tension: { value: (components.tension ?? 0) * gate, max: 20 },
+		highlights: { value: (components.highlights ?? 0) * highlightsMult, max: 20 },
 		offense: { value: components.offense ?? 0, max: 10 }
 	};
 }
@@ -59,7 +58,7 @@ export function sortGamesByV4(games: GameStats[], order: GameSort): GameStats[] 
 				return { game, primary: rating, secondary: components?.highlights ?? -1 };
 			}
 			const contribution = effectivePillars(components)?.[order].value ?? -1;
-			return { game, primary: contribution, secondary: rating };
+			return { game, primary: Math.round(contribution), secondary: rating };
 		})
 		.sort((a, b) => b.primary - a.primary || b.secondary - a.secondary)
 		.map(({ game }) => game);
